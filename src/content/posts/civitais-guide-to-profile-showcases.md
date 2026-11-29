@@ -12,7 +12,7 @@ author: "civitai"
 covers:
   - "profile-showcases"
 image: "/images/guides/civitais-guide-to-profile-showcases/cover.webp"
-reviewed: "2026-11-20"
+reviewed: "2026-11-29"
 excerpt: "Add your own showcase sections to your Civitai profile: pick up to 32 images, models or articles per showcase, put them in your order, and give each one its own button."
 seo:
   title: "Civitai's Guide to Profile Showcases - Civitai Education"
@@ -22,6 +22,7 @@ seo:
 
 | **Last Updated** | **Changes** |
 | --- | --- |
+| 11/29/2026 | Typed picker searches find videos too; added the edit pencil on each showcase. |
 | 11/21/2026 | Added the image picker's empty-search list and View all on the top Showcase. |
 | 11/20/2026 | Fixed the profile button name to Customize profile. |
 | 11/20/2026 | First version. |
@@ -43,7 +44,7 @@ Showcases let you choose what your profile shows first. Before, your profile sho
 1. Open **Customize profile** and go to **Page sections**.
 2. Press **Add showcase section**.
 3. Choose whether it holds images, models or articles, and give it a title.
-4. Pick items. The search only returns your own work of that type. For images, an empty search box lists up to 100 of your newest published images and videos, and you can scroll the list. Typing a search still finds images only.
+4. Pick items. The search only returns your own work of that type. For images, an empty search box lists up to 100 of your newest published images and videos, and you can scroll the list. Typing a search finds your own images and videos too.
 5. Drag the items to put them in order, then save.
 
 ## Add as you go {#add-as-you-go}
@@ -52,6 +53,7 @@ You do not have to build a showcase in one sitting. On any of your images, model
 
 ## Order, hide and move {#order}
 
+- On your own profile, each showcase has a pencil button beside its title that opens its editor. Only you see it.
 - Drag items inside a showcase to reorder them.
 - Drag the showcase itself to move it up or down your profile, or switch it off to hide it.
 - Viewers see your order. The automatic sections, such as Most popular models, stay wherever you put them.

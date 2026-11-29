@@ -29,6 +29,7 @@ seo:
 | 5/13/2025 | New Updates Feed |
 | 4/1/2026 | Updated birthday section |
 | 10/29/2026 | Real-person likeness answer matches the Terms of Service; Known Bugs points to the Issues page; fixed the Discord link; merged the two DM questions |
+| 11/29/2026 | Updated the answer on stopping a training run for Training Studio |
 
 ## This FAQ
 
@@ -161,9 +162,7 @@ You can also read the full Civitai **Data Storage Policy** here – [https://c
 
 ### Can I interrupt or stop LoRA training?
 
-No, once you’ve started training with the Civitai on-site LoRA trainer you _cannot_ interrupt processing.
-
-The little trash can icon can be used to remove trained models from your account _**after**_ training completes.
+No. Training Studio has no way to stop or cancel a run that is training, and the trash icon is not offered for it. Once a run has finished or failed, you can use the trash icon to delete it if it has no model page. See [Civitai’s Guide to Training Studio](/civitais-guide-to-training-studio/).
 
 ### Can I use a Celebrity LoRA on the Civitai Image Generator?
 

@@ -28,7 +28,7 @@ seo:
 
 ## What is a Bounty?
 
-**Bounties** are challenges created by our users, each carrying a specific [Buzz r](/civitais-guide-to-buzz-%e2%9a%a1/)[e](/civitais-guide-to-buzz-%e2%9a%a1/)[ward](/civitais-guide-to-buzz-%e2%9a%a1/). As such, Bounties are a way for the community to collaborate, solve real-world generative AI challenges, and be rewarded for contributing to the Community.
+**Bounties** are challenges created by our users, each carrying a specific [Buzz reward](/civitais-guide-to-on-site-currency-buzz-%e2%9a%a1/). As such, Bounties are a way for the community to collaborate, solve real-world generative AI challenges, and be rewarded for contributing to the Community.
 
 If you need something created, but don’t have the time or technical knowledge, you can post a Bounty, which other Civitai community members can submit their **Entries** to. It’s a little like trading for services at a marketplace!
 

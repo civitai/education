@@ -60,7 +60,7 @@ This Guide will be updated and expanded over time!
 
 ## Who has Access, & what’s the cost? {#who-has-access-what-s-the-cost}
 
-The LoRA Trainer is open to **all users**. Training costs vary by base model – starting from [500 Buzz](/civitais-guide-to-buzz-%e2%9a%a1/) for SD 1.5 and SDXL models, with more advanced models (Flux, video, etc.) costing more. The exact cost is shown before you submit your training job.
+The LoRA Trainer is open to **all users**. Training costs vary by base model – starting from [500 Buzz](/civitais-guide-to-on-site-currency-buzz-%e2%9a%a1/) for SD 1.5 and SDXL models, with more advanced models (Flux, video, etc.) costing more. The exact cost is shown before you submit your training job.
 
 Note that LoRA training jobs with very high **Epochs** and **Repeats** will require more Buzz, on a sliding scale, but for 90% of training jobs the cost will be **close to the base cost**!
 

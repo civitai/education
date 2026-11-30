@@ -31,7 +31,7 @@ deprecated:
 
 The Civitai Cosmetic Shop is a fun way to elevate the aesthetics of your profile, ensuring you stand out from the crowd of other Creators. Offering a range of cosmetic options, you can customize the appearance of your profile, and it’s not just about looking great— it’s about making a statement and highlighting your work!
 
-Cosmetics are available to purchase with [Buzz ?](/civitais-guide-to-buzz-%e2%9a%a1/), and are split into four categories;
+Cosmetics are available to purchase with [Buzz](/civitais-guide-to-on-site-currency-buzz-%e2%9a%a1/), and are split into four categories;
 
 ### **Profile Backgrounds** {#profile-backgroundsddddd}
 

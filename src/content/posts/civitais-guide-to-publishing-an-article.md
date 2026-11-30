@@ -14,7 +14,7 @@ covers:
   - "article-editor"
   - "article-scheduling"
   - "image-scanning"
-reviewed: "2026-10-26"
+reviewed: "2026-11-30"
 excerpt: "Write, save, schedule, publish and edit an article on Civitai: the editor, the cover image, categories and tags, image scanning, and daily limits."
 image: "/images/guides/civitais-guide-to-publishing-an-article/cover.webp"
 seo:
@@ -24,6 +24,7 @@ seo:
 
 | **Last Updated** | **Changes** |
 | --- | --- |
+| 11/30/2026 | Insert Markdown button for tables |
 | 10/26/2026 | First version |
 
 Articles are Civitai's long-form posts: guides, release notes, tutorials and write-ups that sit beside models and images. You write them in a built-in editor, and they are open to comments and reactions once they are published.
@@ -55,6 +56,8 @@ The editor has the writing area on the left and the article settings on the righ
 
 - **Title.** Required, up to 100 characters. The placeholder suggests a style: "How to create your own LoRA".
 - **Content.** Required. The editor has a toolbar that stays on screen as you scroll, with options for headings, text formatting, lists, links, images, videos, polls, colors, timestamps and blurbs.
+
+To add a table, use the **Insert Markdown** button on the toolbar. Paste or type Markdown, including pipe tables such as `| Setting | Value |`, then choose **Insert**. The Markdown becomes formatted text and tables in your article, which you can keep editing in the editor.
 
 An article with no content cannot be saved.
 

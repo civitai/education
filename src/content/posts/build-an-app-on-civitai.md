@@ -8,7 +8,6 @@ categories:
 tags:
   - "guide"
 author: "civitai"
-unlisted: true
 covers:
   - "apps"
   - "app-assistant"
@@ -17,10 +16,6 @@ seo:
   title: "Build an App on Civitai, No Coding Needed - Civitai Education"
   description: "How to build a Civitai App with the App Assistant: request access, describe your app in plain words, add cover art, submit for review and read feedback."
 ---
-
-:::note
-Review copy for the Apps launch on November 10. This page is not listed anywhere and is hidden from search engines.
-:::
 
 You have an idea for a small tool: a sticker maker, a LoRA tester, a daily prompt challenge. You don't write code. You can still build it. Civitai Apps lets you describe what you want, watch it take shape, and share it with other creators, all on Civitai.
 
@@ -36,13 +31,13 @@ Apps are in the store for everyone. An App is a small program that runs inside C
 
 ## 2. Getting access to build
 
-Using Apps is open to everyone. Building one with the App Assistant starts with a request, because the Assistant is open to a small group while the platform is in beta.
+Using Apps is open to everyone, and so is building one. You ask for builder access once, and for most accounts it is granted on the spot.
 
-1. Go to **Apps → Build** (civitai.com/apps/build).
-2. Press **Request access**.
-3. Answer one question: *What do you want to build?* Tell us the idea, who it's for, and what it should do. Links to a sketch, a similar app or your own work help. A moderator reads every request.
+1. Go to **Apps → Build** (civitai.com/apps/build). If you're signed out, the button takes you through sign-in first and brings you back to this page.
+2. Optionally, tell us *what you want to build*: the idea, who it's for, and what it should do.
+3. Press **Request access**.
 
-The same page then shows where your request stands:
+If your account is in good standing, you're approved right away: the page says "You have access" and reloads with the App Assistant open. Otherwise your request waits for a moderator, and the same page shows where it stands:
 
 - **Pending**: "A moderator will review your request."
 - **Approved**: "You can build apps now. Reload this page and the App Assistant opens here." Press **Open the App Assistant**.
@@ -214,7 +209,7 @@ You can also ask the App Assistant what a moderator said about your app and what
 
 Prefer to write code yourself, or hand the job to a coding agent? Everything the Assistant makes is built on the same tools.
 
-> **Submitting from the CLI is invite-only at launch.** `civitai app submit` needs an approved Request access on /apps/build (section 2). You can install the CLI, log in, scaffold, validate and run an app locally without it.
+> **Submitting from the CLI needs builder access.** `civitai app submit` needs an approved Request access on /apps/build (section 2). You can install the CLI, log in, scaffold, validate and run an app locally without it.
 
 **CLI** (`civitai/cli`):
 

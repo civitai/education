@@ -65,7 +65,7 @@ According to Stability AI’s own ELO scoring, the models lead the market in pro
 
 ![](/wp-content/uploads/2024/10/chart1-1024x527.webp)
 
-## Using on Civitai’s Image Generator {#using-on-civitai-s-image-generator}
+## SD 3.5 on Civitai’s Image Generator (retired) {#using-on-civitai-s-image-generator}
 
 SD 3.5 models are no longer available on the [Image Generator](/using-civitai-the-on-site-image-generator/) (see the Stability AI AUP Update above), and their model pages are no longer hosted on Civitai. The screenshot below shows the Generator as it was at launch.
 

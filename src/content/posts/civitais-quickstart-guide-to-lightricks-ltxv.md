@@ -173,7 +173,7 @@ You’ll need one version of the Lightricks LTXV model, and a Clip Text Encoder 
 | Lightricks LTXV 2b v0.9.5 (Latest) | ComfyUI\\models\\checkpoints | [Civitai](https://civitai.com/models/982559?modelVersionId=1499827) |
 | Lightricks LTXV 2b v0.9.1 | ComfyUI\\models\\checkpoints | [Civita](https://civitai.com/models/982559?modelVersionId=1182093)[i](https://civitai.com/models/982559?modelVersionId=1182093) |
 | Lightricks LTXV 2b v0.9 | ComfyUI\\models\\checkpoints | [Civitai](https://civitai.com/models/982559/lightricks-ltxv) |
-| t5xxl\_fp16 Clip Text Encoder | ComfyUI\\models\\clip | [Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/text_encoders/t5xxl_fp16.safetensors) |
+| t5xxl\_fp16 Clip Text Encoder | ComfyUI\\models\\clip | [Hugging Face](https://huggingface.co/comfyanonymous/flux_text_encoders/blob/main/t5xxl_fp16.safetensors) |
 
 ### ComfyUI Basic Workflows
 

@@ -86,7 +86,7 @@ Make sure to put either **sd3\_medium\_incl\_clips.safetensors** or **sd3\_mediu
 
 The [SD3 Medium](https://huggingface.co/stabilityai/stable-diffusion-3-medium/tree/main) base file **does not contain text encoder/CLIP weights so you must load them separately to use that file**.
 
-Download the **text encoder** weights from Civitai and put them in your **ComfyUI/models/clip/** directory. sd3\_medium.safetensors should be put in your **ComfyUI/models/checkpoints/** directory.
+Download the **text encoder** weights from Hugging Face (links above) and put them in your **ComfyUI/models/clip/** directory. sd3\_medium.safetensors should be put in your **ComfyUI/models/checkpoints/** directory.
 
 ## How do I make images?
 

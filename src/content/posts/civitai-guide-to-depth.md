@@ -204,7 +204,7 @@ Once we’ve generated a 3D Inpainted `**.ply**` mesh, we can generate video wit
 
 ### Create 3D Models
 
-The website Depth Player (no longer online) was a tool which takes an image, and associated depth map, as input, and produces a `**Wavefront OBJ**` file as output (much like the Generate Simple 3D Mesh option in the Depth extension, but with a little more interactivity).
+The website Depth Player (no longer online) was a tool which took an image, and associated depth map, as input, and produced a `**Wavefront OBJ**` file as output (much like the Generate Simple 3D Mesh option in the Depth extension, but with a little more interactivity).
 
 It’s not a “_true_” 3D model which can be entirely rotated – we’re generating depth from a _**2D**_ image by displacing a a plane mesh. `**.obj**` files are ubiquitous and can be imported into many 3D applications.
 

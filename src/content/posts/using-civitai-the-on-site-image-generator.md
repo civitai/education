@@ -57,7 +57,7 @@ One of the best things about the Civitai Generator is that it has access to lite
 
 Upon logging into Civitai, you’ll notice a blue “**Create**” button in the top right of the screen (all pages). Clicking this expands the Generator drawer from the left of the screen.
 
-There’s also a **full screen** Image Generation pane, accessible via [https://civit](https://civitai.com/generate)[ai.co](https://civitai.com/generate)[m/generate](https://civitai.com/generate)
+There’s also a **full screen** Image Generation pane, accessible via [https://civitai.com/generate](https://civitai.com/generate)
 
 [![](/wp-content/uploads/2023/09/Screenshot-2024-07-18-140124-1024x434.webp)](https://civitai.com/generate)
 

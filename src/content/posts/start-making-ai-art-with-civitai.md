@@ -83,7 +83,7 @@ There are many big-players in the AI art world – here are a few names you’ll
 
 ## Controversies
 
-There are already a number of lawsuits challenging various aspects of the technology. Microsoft, GitHub and OpenAI are currently facing a [class-action lawsuit](https://www.theverge.com/2023/1/28/23575919/microsoft-openai-github-dismiss-copilot-ai-copyright-lawsuit), while Midjourney and Stability AI are [facing a lawsuit](https://stablediffusionlitigation.com/) alleging they infringed upon the rights of artists in the creation of their products.
+There are already a number of lawsuits challenging various aspects of the technology. Microsoft, GitHub and OpenAI are currently facing a [class-action lawsuit](https://www.theverge.com/2023/1/28/23575919/microsoft-openai-github-dismiss-copilot-ai-copyright-lawsuit), while Midjourney and Stability AI are facing a lawsuit alleging they infringed upon the rights of artists in the creation of their products.
 
 Whatever the outcome, Generative AI is here to stay.
 

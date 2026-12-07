@@ -28,7 +28,7 @@ seo:
 
 ## The Rise of AI Influencers
 
-The past few years have seen a quiet revolution on social media – a new species of creator: the AI, or virtual, influencer. These digital personalities look real[\*](https://www.nobodysausage.com/), post like humans, and close sponsorship deals just like their human counterparts.
+The past few years have seen a quiet revolution on social media – a new species of creator: the AI, or virtual, influencer. These digital personalities look real, post like humans, and close sponsorship deals just like their human counterparts.
 
 At Civitai, we’ve seen this shift firsthand – through conversations with creators and the surge of training data flowing through our LoRA Trainer. More and more people are experimenting with digital personas, and it’s easy to see why: the tools have matured, the audience is curious, and the market is wide open.
 

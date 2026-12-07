@@ -65,12 +65,9 @@ According to Stability AI’s own ELO scoring, the models lead the market in pro
 
 ![](/wp-content/uploads/2024/10/chart1-1024x527.webp)
 
-## Using on Civitai’s Image Generator {#using-on-civitai-s-image-generator}
+## SD 3.5 on Civitai’s Image Generator (retired) {#using-on-civitai-s-image-generator}
 
-SD 3.5 Large and Turbo are available for use on the [Image Generator](/using-civitai-the-on-site-image-generator/). Find them from the model search, or the **Create** buttons on the models;
-
--   [SD 3.5 Larg](https://civitai.com/models/878387/stable-diffusion-35-large)[e](https://civitai.com/models/878387/stable-diffusion-35-large)
--   [SD 3.5 Turbo](https://civitai.com/models/878645/stable-diffusion-35-large-turbo)
+SD 3.5 models are no longer available on the [Image Generator](/using-civitai-the-on-site-image-generator/) (see the Stability AI AUP Update above), and their model pages are no longer hosted on Civitai. The screenshot below shows the Generator as it was at launch.
 
 ![](/wp-content/uploads/2024/10/Screenshot-2024-10-28-215013-1024x539.webp)
 
@@ -104,19 +101,19 @@ SD 3.5 comes in three flavors; **Large**, **Large Turbo**, and **Medium** weight
 
 | Model | Download Link |
 | --- | --- |
-| Stable Diffusion 3.5 Large | [Civitai](https://civitai.com/models/878387) |
-| Stable Diffusion 3.5 Large Turbo | [Civitai](https://civitai.com/models/878645/stable-diffusion-35-large-turbo) |
-| Stable Diffusion 3.5 Medium | [Civitai](https://civitai.com/models/896953) |
-| Comfy-Org Stable Diffusion Large 3.5 pf8 (with text encoders built in) | [Civitai](https://civitai.com/models/879259/comfyorg-stable-diffusion-35-large-fp8) / [HuggingFace](https://huggingface.co/Comfy-Org/stable-diffusion-3.5-fp8/blob/main/sd3.5_large_fp8_scaled.safetensors) |
+| Stable Diffusion 3.5 Large | [Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) |
+| Stable Diffusion 3.5 Large Turbo | [Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-large-turbo) |
+| Stable Diffusion 3.5 Medium | [Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
+| Comfy-Org Stable Diffusion Large 3.5 pf8 (with text encoders built in) | [HuggingFace](https://huggingface.co/Comfy-Org/stable-diffusion-3.5-fp8/blob/main/sd3.5_large_fp8_scaled.safetensors) |
 
 To run SD3.5, the following Clip Text Encoders are also required;
 
 | Model | Download Link |
 | --- | --- |
-| [OpenCLIP-ViT/G](https://github.com/mlfoundations/open_clip) | [Civitai](https://civitai.com/models/497255?modelVersionId=568378) / [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/clip_g.safetensors) |
-| [CLIP-ViT/L](https://github.com/openai/CLIP/tree/main) | [Civitai](https://civitai.com/models/497255?modelVersionId=568347) / [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/clip_l.safetensors) |
-| [T5-xxl](https://huggingface.co/google/t5-v1_1-xxl)\_fp16 | [Civitai](https://civitai.com/models/497255?modelVersionId=568485) / [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/t5xxl_fp16.safetensors) |
-| [T5-xxl](https://huggingface.co/google/t5-v1_1-xxl)\_fp8\_e4m3fn | [Civitai](https://civitai.com/models/497255?modelVersionId=568405) / [Hu](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/t5xxl_fp8_e4m3fn.safetensors)[ggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/t5xxl_fp8_e4m3fn.safetensors) |
+| [OpenCLIP-ViT/G](https://github.com/mlfoundations/open_clip) | [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/clip_g.safetensors) |
+| [CLIP-ViT/L](https://github.com/openai/CLIP/tree/main) | [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/clip_l.safetensors) |
+| [T5-xxl](https://huggingface.co/google/t5-v1_1-xxl)\_fp16 | [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/t5xxl_fp16.safetensors) |
+| [T5-xxl](https://huggingface.co/google/t5-v1_1-xxl)\_fp8\_e4m3fn | [HuggingFace](https://huggingface.co/stabilityai/stable-diffusion-3.5-large/blob/main/text_encoders/t5xxl_fp8_e4m3fn.safetensors) |
 
 To be placed within the **\\ComfyUI\\models\\clip** directory.
 

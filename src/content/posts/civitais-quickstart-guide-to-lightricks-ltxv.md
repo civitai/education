@@ -166,14 +166,14 @@ Prompt: _A woman with blonde hair styled up, wearing a black dress with sequins 
 
 ### Required Files
 
-You’ll need one version of the Lightricks LTXV model, and a Clip Text Encoder – you may already have this if you’ve previously dabbled in Flux or SD3. Both files are available on Civitai.
+You’ll need one version of the Lightricks LTXV model, and a Clip Text Encoder – you may already have this if you’ve previously dabbled in Flux or SD3. Links to both files are below.
 
 | Model | Download Location | Download Source |
 | --- | --- | --- |
 | Lightricks LTXV 2b v0.9.5 (Latest) | ComfyUI\\models\\checkpoints | [Civitai](https://civitai.com/models/982559?modelVersionId=1499827) |
 | Lightricks LTXV 2b v0.9.1 | ComfyUI\\models\\checkpoints | [Civita](https://civitai.com/models/982559?modelVersionId=1182093)[i](https://civitai.com/models/982559?modelVersionId=1182093) |
 | Lightricks LTXV 2b v0.9 | ComfyUI\\models\\checkpoints | [Civitai](https://civitai.com/models/982559/lightricks-ltxv) |
-| t5xxl\_fp16 Clip Text Encoder | ComfyUI\\models\\clip | [Civitai](https://civitai.com/models/497255?modelVersionId=568485) |
+| t5xxl\_fp16 Clip Text Encoder | ComfyUI\\models\\clip | [Hugging Face](https://huggingface.co/comfyanonymous/flux_text_encoders/blob/main/t5xxl_fp16.safetensors) |
 
 ### ComfyUI Basic Workflows
 
@@ -258,7 +258,7 @@ The best way to install the [LTXV custom](https://github.com/Lightricks/ComfyUI-
 
 Once all the required node-dependencies are installed – use the ComfyUI manager to resolve any missing node warnings – you can simply add a short prompt (text-to-video), or drop an initial image (image-to-video), and the generation process can begin!
 
-The following Workflows are official Lightricks creations, which have been re-organized and grouped for clarity, but otherwise unedited. If you’d prefer to use the originals, they can be found [here (text-to-video)](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/master/assets/ltxvideo-t2v.json) and [here (ima](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/master/assets/ltxvideo-i2v.json)[ge-t](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/master/assets/ltxvideo-i2v.json)[o-video)](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/master/assets/ltxvideo-i2v.json).
+The following Workflows are official Lightricks creations, which have been re-organized and grouped for clarity, but otherwise unedited. If you’d prefer to use the originals, they can be found [here (text-to-video)](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/bdde649e2506ac52d125eab18bb65892fbb5eb28/assets/ltxvideo-t2v.json) and [here (image-to-video)](https://github.com/Lightricks/ComfyUI-LTXVideo/blob/bdde649e2506ac52d125eab18bb65892fbb5eb28/assets/ltxvideo-i2v.json).
 
 ![](/wp-content/uploads/2024/11/Advanced-LTXV-Img2Video-1024x415.webp)
 
@@ -322,7 +322,7 @@ Example prompts;
 
 ## Limitations {#notifications}
 
--   Licensing! LTXV uses the **Rail-M** license, [full text available here](https://huggingface.co/Lightricks/LTX-Video/blob/main/License.txt).
+-   Licensing! LTXV uses the **Rail-M** license, [full text available here](https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt).
 
 ## I need more help!
 

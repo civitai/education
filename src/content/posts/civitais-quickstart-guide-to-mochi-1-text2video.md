@@ -96,7 +96,7 @@ Note that local video generation with these Mochi models is, at time of writing,
 | Mochi 1 Preview BF16 | models/diffusion\_models | [Civitai](https://civitai.com/models/922390/mochi-1-preview-video-model) |
 | Mochi 1 FP8 Scaled | models/diffusion\_models | [Civitai](https://civitai.com/models/922390?modelVersionId=1032472) |
 | Mochi VAE | ComfyUI/models/vae | [Civita](https://civitai.com/models/922390?modelVersionId=1035187)[i](https://civitai.com/models/922390?modelVersionId=1035187) |
-| T5XXL FP16 | models/clip | [Civitai](https://civitai.com/models/497255?modelVersionId=568485) |
+| T5XXL FP16 | models/clip | [Hugging Face](https://huggingface.co/comfyanonymous/flux_text_encoders/blob/main/t5xxl_fp16.safetensors) |
 | T5XXL FP8 e4m3fn Scaled | models/clip | [Civitai](https://civitai.com/models/922390?modelVersionId=1038246) |
 
 ### ComfyUI

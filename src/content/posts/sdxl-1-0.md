@@ -104,7 +104,7 @@ The base model, refiner, and vae are all hosted on **[Civitai.com](http://civit
 
 -   [SDXL 1.0 Base Model](https://civitai.com/models/101055) (With Baked V1.0 VAE)
 -   [SDXL 1.0 Refiner](https://civitai.com/models/101055?modelVersionId=126613)
--   [SDXL 1.0 VAE (0.9 VAE)](https://civitai.com/api/download/models/126613?type=VAE) – See below
+-   [SDXL VAE (Stability AI)](https://huggingface.co/stabilityai/sdxl-vae) – See below
 
 ### How do we use it?
 

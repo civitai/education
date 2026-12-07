@@ -148,7 +148,7 @@ Creator [Kijai](https://huggingface.co/Kijai) has released compressed fp8 versio
 | Flux.1 Models | HF Link |
 | --- | --- |
 | flux1-dev-fp8.safetensors | [Kijai HF Repository](https://huggingface.co/Kijai/flux-fp8/blob/main/flux1-dev-fp8.safetensors) |
-| flux1-schnell-fp8.safetensors | [Kijai HF Repository](https://huggingface.co/Kijai/flux-fp8/blob/main/flux1-schnell-fp8.safetensors) |
+| flux1-schnell-fp8-e4m3fn.safetensors | [Kijai HF Repository](https://huggingface.co/Kijai/flux-fp8/blob/main/flux1-schnell-fp8-e4m3fn.safetensors) |
 
 You’ll also need a basic text-to-image workflow to get started. The download link below provides a straightforward setup with some solid pre-set options.
 

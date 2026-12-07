@@ -244,7 +244,7 @@ Custom Nodes for ComfyUI are available! Clone these repositories into the ComfyU
 
 Two of the most popular repos are;
 
--   [ArtVe](https://github.com/ArtVentureX)[ntur](https://github.com/ArtVentureX)[eX](https://github.com/ArtVentureX)‘s [com](https://github.com/ArtVentureX/comfyui-animatediff)[fyui](https://github.com/ArtVentureX/comfyui-animatediff)[\-animatediff implementation](https://github.com/ArtVentureX/comfyui-animatediff).
+-   [ArtVentureX’s comfyui-animatediff implementation](https://github.com/ArtVentureX/comfyui-animatediff).
 
 <figure><img src="/wp-content/uploads/2023/09/255335486-a88e2141-c55f-4bdb-b6ca-9155b6639114-1024x550.webp" alt="" width="1024" height="550" loading="lazy"><figcaption>Example txt2img flow from ArtVentureX’s ComfyUI nodes</figcaption></figure>
 

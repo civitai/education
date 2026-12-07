@@ -53,16 +53,16 @@ For more technical details, please refer to the [Research paper](https://stabil
 
 ## Where do I get it?
 
-You can [downl](https://civitai.com/models/497255)[oa](https://civitai.com/models/497255)[d](https://civitai.com/models/497255) all the SD3 safetensors, Text Encoders, and example ComfyUI workflows from Civitai, [here](https://civitai.com/models/497255).
+SD3 is no longer hosted on Civitai. You can download the SD3 safetensors, Text Encoders, and Stability AI’s example ComfyUI workflows from [Stability AI on Hugging Face](https://huggingface.co/stabilityai/stable-diffusion-3-medium). The repository is gated: sign in to Hugging Face and accept Stability AI’s license to download.
 
--   [SD3 Medium](https://civitai.com/models/497255?modelVersionId=552771) (4.2 GB)
--   [SD3 Medium Incl Clips](https://civitai.com/models/497255?modelVersionId=568278) (5.8 GB)
--   [SD3 Medium Incl Clips T5XXLFP8](https://civitai.com/models/497255?modelVersionId=568392) (10.6 GB)
+-   [SD3 Medium](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/sd3_medium.safetensors) (4.2 GB)
+-   [SD3 Medium Incl Clips](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/sd3_medium_incl_clips.safetensors) (5.8 GB)
+-   [SD3 Medium Incl Clips T5XXLFP8](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/sd3_medium_incl_clips_t5xxlfp8.safetensors) (10.6 GB)
 
--   [Text Encoder Clip L](https://civitai.com/models/497255?modelVersionId=568347) (234 MB)
--   [Text Encoder Clip G](https://civitai.com/models/497255?modelVersionId=568378) (1.3 GB)
--   [Text Encoder t5xxl\_fp8\_e4m3fn](https://civitai.com/models/497255?modelVersionId=568405) (4.7 GB)
--   [Text Encoder t5xxl\_fp16](https://civitai.com/models/497255?modelVersionId=568485) (9.5 GB)
+-   [Text Encoder Clip L](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/text_encoders/clip_l.safetensors) (234 MB)
+-   [Text Encoder Clip G](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/text_encoders/clip_g.safetensors) (1.3 GB)
+-   [Text Encoder t5xxl\_fp8\_e4m3fn](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/text_encoders/t5xxl_fp8_e4m3fn.safetensors) (4.7 GB)
+-   [Text Encoder t5xxl\_fp16](https://huggingface.co/stabilityai/stable-diffusion-3-medium/blob/main/text_encoders/t5xxl_fp16.safetensors) (9.5 GB)
 
 ## What do I download? IMPORTANT! READ ME!
 
@@ -90,19 +90,19 @@ Download the **text encoder** weights from Civitai and put them in your **Comfy
 
 ## How do I make images?
 
-You can download pre-made ComfyUI workflows [here](https://civitai.com/models/497255?modelVersionId=568256);
+Stability AI’s example ComfyUI workflows are in the [comfy_example_workflows folder](https://huggingface.co/stabilityai/stable-diffusion-3-medium/tree/main/comfy_example_workflows) of the Hugging Face repository;
 
 <div class="columns">
 
 <div class="column">
 
-<figure><a href="https://civitai.com/models/497255?modelVersionId=568256"><img src="/wp-content/uploads/2024/06/workflow_simple-1024x313.webp" alt="" width="1024" height="313" loading="lazy"></a><figcaption><em>Simple txt2img Workflow</em></figcaption></figure>
+<figure><a href="https://huggingface.co/stabilityai/stable-diffusion-3-medium/tree/main/comfy_example_workflows"><img src="/wp-content/uploads/2024/06/workflow_simple-1024x313.webp" alt="" width="1024" height="313" loading="lazy"></a><figcaption><em>Simple txt2img Workflow</em></figcaption></figure>
 
 </div>
 
 <div class="column">
 
-<figure><a href="https://civitai.com/models/497255?modelVersionId=568256"><img src="/wp-content/uploads/2024/06/workflow_multi-1024x352.webp" alt="" width="1024" height="352" loading="lazy"></a><figcaption><em>Multi-Prompt Workflow</em></figcaption></figure>
+<figure><a href="https://huggingface.co/stabilityai/stable-diffusion-3-medium/tree/main/comfy_example_workflows"><img src="/wp-content/uploads/2024/06/workflow_multi-1024x352.webp" alt="" width="1024" height="352" loading="lazy"></a><figcaption><em>Multi-Prompt Workflow</em></figcaption></figure>
 
 </div>
 

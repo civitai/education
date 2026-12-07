@@ -40,7 +40,7 @@ There’s now an [even faster Turbo version](https://huggingface.co/stabilityai/
 
 The use-case for SDXL Turbo is similar to that of the [LCM LoRA/architecture](/quickstart-guide-to-lcm-lora-acceleration-modules/) – **super-fast inference.** There’s a speed/quality trade-off, but if you need to churn out _hundreds_ of images in seconds; this is a viable option.
 
-More exciting than Stability’s base model are the developments coming from the Civitai Community. Creator [SoCalGuitarist](https://civitai.com/user/socalguitarist) has created the [first super-fast SDXL model](https://civitai.com/models/215418), based on the SDXL Turbo architecture, which allows for fast generations at normal SDXL image dimensions, and quality.
+More exciting than Stability’s base model are the developments coming from the Civitai Community. Creator [SoCalGuitarist](https://civitai.com/user/socalguitarist) has created the first super-fast SDXL model, based on the SDXL Turbo architecture, which allows for fast generations at normal SDXL image dimensions, and quality.
 
 <div data-embed="videopress" data-src="https://videopress.com/embed/jHgV36he?cover=1&amp;autoPlay=1&amp;controls=0&amp;loop=1&amp;muted=1&amp;persistVolume=0&amp;preloadContent=metadata&amp;useAverageColor=1&amp;hd=0" data-title="VideoPress Video Player" data-width="800" data-height="383"><figcaption><em>Real-time prompting with SDXL Turbo</em> (Windows, RTX 4090)</figcaption></div>
 
@@ -74,7 +74,7 @@ You can download the SDXL Turbo models from Civitai here, and drop them into eit
 | SDXL Turbo (Pruned, fp16) | [Link](https://civitai.com/models/215478?modelVersionId=242797) | [Link](https://huggingface.co/stabilityai/sdxl-turbo/blob/main/sd_xl_turbo_1.0_fp16.safetensors) |
 | SD Turbo | [Lin](https://civitai.com/models/220609/sd-turbo)[k](https://civitai.com/models/220609/sd-turbo) | [Lin](https://huggingface.co/stabilityai/sd-turbo/tree/main)[k](https://huggingface.co/stabilityai/sd-turbo/tree/main) |
 
-SDXL Turbo is also available on StabilityAI’s [Clipdrop image generation](https://clipdrop.co/stable-diffusion-turbo) service.
+SDXL Turbo is also available on StabilityAI’s Clipdrop image generation service.
 
 ## Workflows & Suggested Settings {#workflows-suggested-settings}
 
@@ -104,7 +104,7 @@ We can use Turbo in a variety of _**super-entertaining**_ ways, including incorp
 
 ## Output Examples
 
-Below are a number of images generated using the SDXL Turbo base model, and [TurboVisionXL](https://civitai.com/models/215418), along with their generation parameters and time-to-generate, on an **RTX 4090 GPU**.
+Below are a number of images generated using the SDXL Turbo base model, and TurboVisionXL, along with their generation parameters and time-to-generate, on an **RTX 4090 GPU**.
 
 <div class="columns">
 
@@ -200,7 +200,7 @@ Below are a number of images generated using the SDXL Turbo base model, and [Tur
 
 <div class="column">
 
--   **Model**: SDXL [Tur](https://civitai.com/models/215418)[bo](https://civitai.com/models/215418)[VisionXL](https://civitai.com/models/215418)
+-   **Model**: SDXL TurboVisionXL
 -   **Dimensions**: 1024×1024
 -   **Steps**: 9
 -   **CFG**: 1.7
@@ -221,7 +221,7 @@ Below are a number of images generated using the SDXL Turbo base model, and [Tur
 
 <div class="column">
 
--   **Model**: SDXL [Tur](https://civitai.com/models/215418)[bo](https://civitai.com/models/215418)[VisionXL](https://civitai.com/models/215418)
+-   **Model**: SDXL TurboVisionXL
 -   **Dimensions**: 1024×1024
 -   **Steps**: 8
 -   **CFG**: 1.7
@@ -234,7 +234,7 @@ Below are a number of images generated using the SDXL Turbo base model, and [Tur
 
 ## Limitations
 
--   This model uses Stability AI’s [Non-Commercial Research Community Licence](https://huggingface.co/stabilityai/sdxl-turbo/blob/main/LICENSE.TXT), allowing for research and non-commercial use only.
+-   This model uses Stability AI’s [Non-Commercial Research Community Licence](https://huggingface.co/stabilityai/sdxl-turbo/blob/main/LICENSE.md), allowing for research and non-commercial use only.
 -   The native output of the **SDXL Turbo** model is 512×512 pixels.
 -   The model cannot render text.
 -   Faces, and people in general, can be funky!

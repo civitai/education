@@ -166,13 +166,13 @@ Haiper.ai offer a range of helpful resources to ensure you get the most out of t
 
 <div class="column">
 
-[![](/wp-content/uploads/2024/11/haipercharacter-1024x576.avif)](https://haiper.ai/blog/character-prompting)
+![](/wp-content/uploads/2024/11/haipercharacter-1024x576.avif)
 
 </div>
 
 <div class="column">
 
-[![](/wp-content/uploads/2024/11/haiper101-1024x576.avif)](https://haiper.ai/blog/prompting-101)
+![](/wp-content/uploads/2024/11/haiper101-1024x576.avif)
 
 </div>
 

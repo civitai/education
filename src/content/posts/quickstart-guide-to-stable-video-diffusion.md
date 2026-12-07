@@ -73,11 +73,11 @@ If you’d like to try SVD on **Google Colab**, this workbook works on the Free 
 
 You’ll need to download one of the SVD models, from the links below, placing them in the **_`ComfyUI/models/checkpoints`_** directory.
 
-| Model | Civitai Link | Original Author Link |
-| --- | --- | --- |
-| img2vid | [Link](https://civitai.com/models/207992) | [HF Lin](https://huggingface.co/latent-consistency/lcm-lora-sdxl/tree/main)[k](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) |
-| img2vid-xt | [Lin](https://civitai.com/models/195519?modelVersionId=225222)[k](https://civitai.com/models/207992?modelVersionId=234202) | [HF Lin](https://huggingface.co/latent-consistency/lcm-lora-sdv1-5)[k](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt) |
-| img2vid-xt-1.1 (latest, see below for settings) | [Link](https://civitai.com/models/207992?modelVersionId=329995) | [HF Link](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt-1-1) |
+| Model | Download Link |
+| --- | --- |
+| img2vid | [Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid) |
+| img2vid-xt | [Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt) |
+| img2vid-xt-1.1 (latest, see below for settings) | [Hugging Face](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt-1-1) |
 
 After **updating your ComfyUI installation**, you’ll see new nodes for **VideoLinearCFGGuidance** and **SVD\_img2vid \_Conditioning**. The Conditioning node takes the following inputs;
 

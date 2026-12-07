@@ -87,7 +87,7 @@ Example outputs to follow.
 
 ### Upscaling with ComfyUI
 
-[ComfyUI](https://comfyanonymous.github.io/) provides some of the most flexible upscaling options, with [literally hundreds of workflows](https://civitai.com/search/models?sortBy=models_v5&query=upscale) and nodes dedicated to image upscaling.
+[ComfyUI](https://github.com/comfyanonymous/ComfyUI) provides some of the most flexible upscaling options, with [literally hundreds of workflows](https://civitai.com/search/models?sortBy=models_v5&query=upscale) and nodes dedicated to image upscaling.
 
 In the **_most simple_** form, a ComfyUI upscale workflow would just use an `**Load Upscale Model**` node, and might look something like;
 

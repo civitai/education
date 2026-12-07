@@ -94,7 +94,7 @@ The API will redirect to a pre signed S3-style URL, which can be used to downloa
 
 The API Documentation can be found on the **Civitai.com** Dev Site – [https://developer.civitai.com](https://developer.civitai.com)
 
-API Reference – [https://developer.civitai.com/docs/api/public-rest](https://developer.civitai.com/docs/api/public-rest)
+API Reference – [https://github.com/civitai/civitai/wiki/REST-API-Reference](https://github.com/civitai/civitai/wiki/REST-API-Reference)
 
 ## API Issues
 

@@ -14,7 +14,7 @@ covers:
   - "model-permissions"
   - "commercial-use-settings"
   - "licensing-fees"
-reviewed: "2026-10-26"
+reviewed: "2026-12-14"
 excerpt: "What the permission checkboxes on a model upload do, how they appear on the model page, and how they differ from licensing fees."
 image: "/images/guides/guide-to-licensing-options-on-civitai/cover.webp"
 seo:
@@ -28,6 +28,7 @@ seo:
 | --- | --- |
 | 3/6/2024 | First version published |
 | 10/26/2026 | Updated permission names, the Commercial Use options, base model rules and the Addendum link. Added a section on licensing fees. Removed outdated screenshots. |
+| 12/14/2026 | Added Filter by License on model Search. |
 
 ## Civitai Model Licensing; What is it, when does it apply, and what does it affect?
 
@@ -71,6 +72,10 @@ Some options depend on others. Selecting **Sell this model** also selects, and l
 Icons on the model page show your choices, green for allowed and red for restricted. Hover over an icon to see what it means. The icons cover commercial use, generation services, whether credit is required, merges, merge sales, and whether merges can use different permissions.
 
 If your model uses SD 1.5 or SDXL 1.0 as its base, the model page shows an **Addendum** link beside the base model license. Click it to read the license and addendum generated for your model.
+
+## Find models by license {#find-by-license}
+
+On [model Search](https://civitai.com/search/models), the **Filter by License** section has one checkbox for each license term, in the same words the model page uses, such as "Sell images they generate" and "Run on Civitai". A model shows only if it allows every term you check. Nothing is checked to start with.
 
 ## Models on other base models {#other-base-models}
 

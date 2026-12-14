@@ -14,7 +14,7 @@ covers:
   - "article-editor"
   - "article-scheduling"
   - "image-scanning"
-reviewed: "2026-11-30"
+reviewed: "2026-12-14"
 excerpt: "Write, save, schedule, publish and edit an article on Civitai: the editor, the cover image, categories and tags, image scanning, and daily limits."
 image: "/images/guides/civitais-guide-to-publishing-an-article/cover.webp"
 seo:
@@ -24,6 +24,7 @@ seo:
 
 | **Last Updated** | **Changes** |
 | --- | --- |
+| 12/14/2026 | Editor note for images readers aren't shown |
 | 11/30/2026 | Insert Markdown button for tables |
 | 10/26/2026 | First version |
 
@@ -160,6 +161,7 @@ Say you want to publish a short guide on captioning images for a LoRA.
 | "You need to wait 24 hours after creating your account to create articles." | Your account was created today. Try again tomorrow. |
 | "Failed to save article" with "You're doing that too much..." on the first save of a new article | You reached your daily limit for new articles. It rises with your Creator Score. |
 | The Publish button is disabled | Hover over it. An embedded image may have been blocked or could not be scanned. Remove or replace it. |
+| A yellow note in the editor says "Some images in this article aren't shown to readers. Re-upload them to show them." | Only you see this note. Civitai can't find the upload for those images, so readers don't see them. The note shows a small preview of each one. Upload those images again, put them back in the article, and save. |
 | The article is stuck on Processing | Scanning is still running. It publishes on its own when it ends. |
 | You cannot find the Schedule button | Scheduling is only for articles that have never been published. A published article shows only Save. |
 | You cannot republish an unpublished article | An article unpublished for a Terms of Service violation cannot be changed. Contact support. |

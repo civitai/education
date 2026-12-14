@@ -247,7 +247,7 @@ The optional **Name your LoRA** field sets the run’s title in My trainings (it
 
 The panel on the right shows **What you’re starting**: type, dataset size, trigger word and sample prompts. Below it is the live **price quote**, with a time estimate. The quote is for your exact settings. If a run cannot be priced, Start is disabled until it can.
 
-If some of your images are still being rated when you reach Review, Start waits, and the panel shows a line such as “Rating 12 images… (40 of 52 rated)”. The rating decides which images count as mature, which affects how you pay (see [Paying with Buzz](#paying-with-buzz)). Start frees up by itself when the rating finishes. To start without waiting, press **Start now**: images not rated yet are then counted from their upload rating. If rating is paused, Review says so, and you can still train.
+If some of your images are still being rated when you reach Review, Start waits, and the panel shows a line such as “Rating 12 images… (40 of 52 rated)”. The rating decides which images count as mature, which affects how you pay (see [Paying with Buzz](#paying-with-buzz)). Start frees up by itself when the rating finishes, or if it stops making progress. To start without waiting, press **Start now**: images not rated yet are then counted from their upload rating. If rating is paused, Review says so, and you can still train.
 
 A failed run is refunded automatically.
 

@@ -16,7 +16,7 @@ covers:
   - "training-base-models"
   - "auto-label"
   - "buzz-training-cost"
-reviewed: "2026-11-22"
+reviewed: "2026-12-14"
 excerpt: "Train a LoRA on Civitai with Training Studio: pick a base model, label your data, set steps, pay with Buzz, then watch each epoch arrive and publish the best one."
 seo:
   title: "Civitai's Guide to Training Studio - Civitai Education"
@@ -29,6 +29,7 @@ seo:
 | 10/26/2026 | First Version |
 | 11/18/2026 | Kohya engine added; classic trainer retired |
 | 11/22/2026 | Corrected the Kohya model list and clip skip. |
+| 12/14/2026 | Start waits while your images are rated, with a Start now button. |
 
 ## What Training Studio is {#what-training-studio-is}
 
@@ -245,6 +246,8 @@ Good set: one prompt close to a training image, one in a new setting, and one wi
 The optional **Name your LoRA** field sets the run’s title in My trainings (it defaults to your trigger word), and you can rename it later.
 
 The panel on the right shows **What you’re starting**: type, dataset size, trigger word and sample prompts. Below it is the live **price quote**, with a time estimate. The quote is for your exact settings. If a run cannot be priced, Start is disabled until it can.
+
+If some of your images are still being rated when you reach Review, Start waits, and the panel shows a line such as “Rating 12 images… (40 of 52 rated)”. The rating decides which images count as mature, which affects how you pay (see [Paying with Buzz](#paying-with-buzz)). Start frees up by itself when the rating finishes. To start without waiting, press **Start now**: images not rated yet are then counted from their upload rating. If rating is paused, Review says so, and you can still train.
 
 A failed run is refunded automatically.
 

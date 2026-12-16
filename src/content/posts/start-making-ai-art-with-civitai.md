@@ -2,7 +2,7 @@
 title: "Start Making Generative AI Art – Civitai.com’s 100% Beginner’s Guide"
 slug: "start-making-ai-art-with-civitai"
 date: "2023-09-14T18:48:48Z"
-modified: "2025-03-14T04:06:37Z"
+modified: "2026-12-16T00:00:00Z"
 categories:
   - "beginner-guides"
 tags:
@@ -26,6 +26,7 @@ seo:
 | 3/4/2024 | Updates! |
 | 7/20/2024 | Huge Update! |
 | 1/24/2025 | Content refresh |
+| 12/16/2026 | Models page rows: Featured, Hot, For you, Recently viewed |
 
 ## Generative AI, & Stable Diffusion {#generative-ai-stable-diffusion}
 
@@ -186,6 +187,8 @@ Most stable diffusion interfaces come with the default Stable Diffusion models,�
 Custom models, models “trained” with new images to produce stunning styles and specific content, or “merged” models – models created from the combination of others, can be downloaded from [Civitai.com](https://www.civitai.com)!
 
 **You are here!** Civitai is the _leading_ model repository for Stable Diffusion checkpoints, and other related Generative AI tools. There are tens of thousands of models to choose from, across many categories; something for everyone!
+
+The [Models page](https://civitai.com/models) opens with a few rows above the full list: **Featured**, **Hot**, **For you** (shown to most signed-in members) and **Recently viewed** (models you have opened lately). When you are signed in, you can hide any of these rows: click the gear at the top right of the page and choose **Customize this page**. Your choice is saved to your account. Turn every row off and you get the plain model list. Hiding **Recently viewed** also stops it keeping track of the models you open.
 
 ![Start Making Generative AI Art - Choose from hundreds of thousands of resources on the Civitai Generator](/wp-content/uploads/2023/09/Screenshot-2024-07-20-105957-1-1024x369.webp)
 

@@ -21,6 +21,7 @@ seo:
 
 | **Last Updated** | **Changes** |
 | --- | --- |
+| 12/16/2026 | Added the Music page: sharing a song, genres, lyrics, timed comments and playlists. |
 | 10/26/2026 | First version. |
 
 ## What is on offer {#what-is-on-offer}
@@ -28,6 +29,8 @@ seo:
 The Civitai generator can make **music** and **sound effects** from a text description. It does this with four engines: **ACE Audio**, **MiniMax Music 3**, **YuE2** and **Sonilo**. You describe the sound, and for the song engines you can also write the lyrics.
 
 There is **no text-to-speech** in the generator. It can't read a script aloud in a chosen voice. If you want spoken sound inside a video, some video engines can generate audio with the clip. See [Video Engines on Civitai in 2026](/video-engines-on-civitai-in-2026/).
+
+Songs you post show up on the [Music page](https://civitai.com/music), where anyone can listen, comment and save them to playlists. See [Share your song on the Music page](#music-page).
 
 You can also train your own audio LoRA on the ACE-Step models in Training Studio. That is covered [near the end](#train-your-own).
 
@@ -138,6 +141,44 @@ To compare engines, run the same description and lyrics on MiniMax Music 3 (the 
 3. Write the prompt: *A wooden door creaks open in a stone hallway, then footsteps echo away.*
 4. Set the length to 8 seconds (the default). The cost button should show about 19 Buzz.
 5. Generate. If the sound is too short or too long for your scene, change the length and run again.
+
+## Share your song on the Music page {#music-page}
+
+The [Music page](https://civitai.com/music) is where songs on Civitai live. Open it from **Music** in the site's top navigation, after Models, Images and Videos.
+
+### Post a song {#post-a-song}
+
+1. Post the track from your generator queue, the same way you post an image.
+2. In the post editor, pick a **Genre** for each song. Civitai listens to the track, suggests genres and fills in the first; you can switch to another suggestion. You can't publish until every song has one, and the editor says so: "Pick a genre for every song to publish".
+3. Optionally, add a cover with **Add cover** (from your generated images or your device), add tags with **+ Tag**, and turn **Allow remixes** on or off.
+4. Publish. Your song shows on the Music page once it has passed review, and on the **Music** tab of your profile.
+
+If you wrote lyrics in the generator, they're saved with the song and timed to it after you post. A song with no lyrics of its own gets lyrics from what is sung, once the song is checked.
+
+### What's on the Music page {#whats-on-the-music-page}
+
+- **Featured:** songs picked by Civitai, with a play button.
+- **Recently played:** the songs you played most recently in this browser.
+- **Rising this week:** the songs with the most plays over the last seven days.
+- **Genre chips and All music:** every song, with the usual sort, period and Filters. Pick a genre chip to see only that genre. Switch between cards and a list with the button beside the sort.
+- **Search:** type in the search box at the top of the site and choose **Songs** to search by title, creator or genre.
+
+Signed in, the gear in the menu bar has **Customize this page**, where you can hide Featured, Recently played or Rising this week.
+
+### Listening {#listening}
+
+- Press play on any song to start the player at the bottom of the screen. The songs after it in the list play next, under **Up next**.
+- Open a song to see its page. If it has lyrics, the current line lights up as the song plays, and you can click a line to jump there.
+- On a phone, tap the player to open the full-screen view with the lyrics, the waveform and **Up next**.
+
+### Comments at a time in the song {#timed-comments}
+
+While the song is playing in the player, its comment box shows **at m:ss**, the time you've reached. Post with it on and your comment is pinned to that moment. Turn it off for a regular comment. Timed comments show as avatars on the player's waveform and pop up as the song reaches them. On a computer, the comments button on the player hides them. On a phone they show in the full-screen view.
+
+### Liked Songs and playlists {#playlists}
+
+- The heart on the player saves a song to **Liked Songs**, which you'll find in your user menu.
+- **Save to playlist** in a song's ⋯ menu adds it to a playlist. A playlist holds songs only. Use **New playlist** in the same dialog to start one.
 
 ## Train your own audio LoRA {#train-your-own}
 

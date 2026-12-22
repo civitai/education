@@ -112,7 +112,7 @@ We’re going to send $10 USD worth of Bitcoin, from Coinbase.com, to our Civita
 
 We paste in our Civitai Bitcoin Deposit address, or, if on mobile, scan the QR code to copy the address to clipboard;
 
-![](/wp-content/uploads/2025/05/image-2.webp)
+<figure><img src="/wp-content/uploads/2025/05/image-2.webp" alt="Civitai crypto deposit panel with a QR code and a Bitcoin deposit address" loading="lazy"><figcaption><em>Example only. Don’t send crypto to this address unless you want to give your Buzz to Civitai. Always use the deposit address shown in your own account.</em></figcaption></figure>
 
 And make our payment!
 

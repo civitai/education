@@ -24,7 +24,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. Replaces the Mochi, Hunyuan and Wan 2.1, and Stable Video Diffusion guides. |
-| 12/22/2026 | Added Seedance v2.6. |
+| 12/22/2026 | Added Seedance v2.6 and the MiniMax H3 2K options. |
 
 ## What this guide covers {#what-this-guide-covers}
 
@@ -109,9 +109,9 @@ MiniMax H3 is the default video engine in the generator, and the one the **Anima
 | Build | What is different | About Buzz for 6 s |
 | --- | --- | --- |
 | **Comfy** (default) | Takes LoRAs, a seed, a steps slider and a **Turbo** checkbox. Text to Video can also take a control video | 408, or 150 with Turbo |
-| **Api** | No extra settings | 1,020 |
+| **Api** | **Standard** (768p or 2K), **Highspeed** (768p) or **Lite** (480p or 768p). Highspeed and Lite are faster and cost less | 1,020 when checked in October; see the cost button |
 | **Max by Fal** | A **Turbo** checkbox (Max or Max Turbo), and 480p, 768p or 1080p | 624 at 768p, 312 with Max Turbo |
-| **HeyGen** | 480p or 768p; start frame only | 141 at 768p |
+| **HeyGen** | 480p, 768p or 2K; start frame only | 141 at 768p |
 
 All builds take text, a start image with an optional last frame (HeyGen takes the start frame only), or up to 9 reference images. Length runs from 4 or 5 seconds up to 15, with a default of 6. Ratios are 16:9, 4:3, 1:1, 3:4 and 9:16. A prompt is required even when you supply images, and there is no negative prompt.
 

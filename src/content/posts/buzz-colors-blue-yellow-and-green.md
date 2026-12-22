@@ -2,6 +2,7 @@
 title: "Buzz Colors: Blue, Yellow and Green"
 slug: "buzz-colors-blue-yellow-and-green"
 date: "2026-10-26T18:00:00Z"
+modified: "2026-12-22T21:00:00Z"
 categories:
   - "civitai"
   - "guides"
@@ -13,7 +14,7 @@ covers:
   - "buzz-yellow"
   - "buzz-green"
   - "buzz-spend-order"
-reviewed: "2026-10-26"
+reviewed: "2026-12-22"
 excerpt: "What Blue, Yellow and Green Buzz are, how you earn or buy each one, what each can pay for, and which one is spent first."
 image: "/images/guides/buzz-colors/cover.webp"
 seo:
@@ -25,6 +26,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. Replaces the older Buzz guide. |
+| 12/22/2026 | Added how to unlock a blocked result with Yellow Buzz. |
 
 ## One currency, three colors
 
@@ -167,7 +169,7 @@ Sign in and open your [Buzz Dashboard](https://civitai.com/user/buzz-dashboard).
 
 ## Troubleshooting
 
-- **A generation on civitai.red was blocked when paid with Blue Buzz.** Blue Buzz is safe for work only. A result rated mature is blocked. Pay with Yellow Buzz instead, or become a member.
+- **A generation on civitai.red was blocked when paid with Blue Buzz.** Blue Buzz is safe for work only. A result rated mature is blocked. If the result shows an unlock price, you can unlock it with Yellow Buzz. It costs the same amount you paid in Blue, and we return that Blue Buzz. Results from private or unpublished models, or from a generation limited to a lower rating, can't be unlocked. Next time, pay with Yellow Buzz, or become a member: members can use Blue Buzz on future mature generations, but a membership won't unlock a result that is already blocked.
 - **The generator says Yellow Buzz can't be used on civitai.com.** Switch to Green Buzz, or go to civitai.red where Yellow is spent.
 - **You can't tip with Blue Buzz.** Tips use your site's color only. Use Green on civitai.com or Yellow on civitai.red.
 - **A reward is missing.** Daily rewards have a cap and reset at midnight UTC. Select Blue at the top of the Buzz Dashboard and open "Ways to earn Blue Buzz" to see what you have earned today.

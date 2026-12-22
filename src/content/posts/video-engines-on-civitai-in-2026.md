@@ -2,6 +2,7 @@
 title: "Video Engines on Civitai in 2026"
 slug: "video-engines-on-civitai-in-2026"
 date: "2026-10-26T21:00:00Z"
+modified: "2026-12-22T20:50:00Z"
 author: "civitai"
 categories:
   - "civitai"
@@ -23,6 +24,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. Replaces the Mochi, Hunyuan and Wan 2.1, and Stable Video Diffusion guides. |
+| 12/22/2026 | Added Seedance v2.6 and the MiniMax H3 2K options. |
 
 ## What this guide covers {#what-this-guide-covers}
 
@@ -39,11 +41,11 @@ Prices in this guide are what the generator's price check returned on October 26
 | The cheapest way to test an idea | LTX 2.3 or 2.5 Distilled | About 40 Buzz for a 5 second 720p clip |
 | A low-cost clip from a still image | Wan 2.2, or MiniMax H3 (Comfy build, with Turbo on) | About 101 Buzz at default settings, and about 150 for 6 seconds |
 | Sound that comes with the clip | For example Veo 3, Kling V3, Seedance, Vidu Q3 or Q4, Flux 3 Video, LTX 2.3 or 2.5 | Each makes audio; see [the audio column](#engines-at-a-glance) |
-| A clip longer than 10 seconds | Wan 3.0 (30 s), Seedance v2.5 (30 s), Flux 3 Video (20 s), LTX 2.3 and 2.5 (20 s), Vidu Q3 and Q4 (16 s), or Kling V3, MiniMax H3, Grok, HappyHorse and Wan 2.7 (15 s) | See [the length column](#engines-at-a-glance) |
+| A clip longer than 10 seconds | Wan 3.0 (30 s), Seedance v2.5 and v2.6 (30 s), Flux 3 Video (20 s), LTX 2.3 and 2.5 (20 s), Vidu Q3 and Q4 (16 s), or Kling V3, MiniMax H3, Grok, HappyHorse and Wan 2.7 (15 s) | See [the length column](#engines-at-a-glance) |
 | A video that starts on one image and ends on another | Wan 2.7, Wan 3.0, Kling V3, Vidu Q1 or Q3, MiniMax H3, LTX, Flux 3 Video | These take an optional last frame |
 | A video that keeps a character or object from your pictures | For example Seedance, Kling V3, Vidu, HappyHorse, Wan 2.7, MiniMax H3 or Veo 3 | These take reference images |
 | An existing video changed by a prompt | Wan 2.7, HappyHorse v1.0, Grok v1.0 | The Edit Video workflow |
-| The highest resolution | Vidu Q4 (up to 4K, from an image) | The other engines go up to 1080p |
+| The highest resolution | Vidu Q4 (from an image) or Seedance v2.6 | Both go up to 4K. See [the resolution column](#engines-at-a-glance) for the others |
 
 ## Pick the workflow first {#pick-the-workflow-first}
 
@@ -71,10 +73,10 @@ Length and resolution are the maximums the generator's form offers. Audio means 
 | --- | --- | --- | --- | --- |
 | Veo 3 | Veo 3.1, Fast Mode and Standard | 8 s | Set by aspect ratio (up to 1920 by 1080) | Checkbox, off by default |
 | Vidu | Q1, Q3, Q4 | 16 s (Q3, Q4) | 1080p (Q3), 4K (Q4) | Q3 checkbox; Q4 always on from an image |
-| MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 1080p (Max) | None |
+| MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 2K (Api Standard, HeyGen), 1080p (Max) | None |
 | Kling | V1.6, V2, V2.5 Turbo, V3 | 15 s (V3) | Not set on the form | V3 checkbox |
 | Grok | v1.0, v1.5 | 15 s | 1080p (v1.5, not in Reference to Video) | None |
-| Seedance | v2 mini, v2 fast, v2, v2.5 | 30 s (v2.5), 15 s others | 1080p (v2 only), 720p others | Checkbox |
+| Seedance | v2 mini, v2 fast, v2, v2.5, v2.6 | 30 s (v2.5, v2.6), 15 s others | 4K (v2.6), 1080p (v2), 720p others | Checkbox |
 | HappyHorse | v1.0, v1.1 | 15 s | 1080p | None |
 | Flux 3 Video | v3.0, v3.0 Max | 20 s | 1080p | Checkbox (off on v3.0, on by default on Max) |
 | LTX | 2.0, 2.3, 2.5 (Dev and Distilled) | 20 s at 720p (2.3, 2.5), 7 s (2.0) | 1080p (2.3, 2.5) | 2.3 and 2.5 checkbox, on by default |
@@ -107,9 +109,9 @@ MiniMax H3 is the default video engine in the generator, and the one the **Anima
 | Build | What is different | About Buzz for 6 s |
 | --- | --- | --- |
 | **Comfy** (default) | Takes LoRAs, a seed, a steps slider and a **Turbo** checkbox. Text to Video can also take a control video | 408, or 150 with Turbo |
-| **Api** | No extra settings | 1,020 |
+| **Api** | **Standard** (768p or 2K), **Highspeed** (768p) or **Lite** (480p or 768p). Highspeed and Lite are faster and cost less | 1,020 when checked in October; see the cost button |
 | **Max by Fal** | A **Turbo** checkbox (Max or Max Turbo), and 480p, 768p or 1080p | 624 at 768p, 312 with Max Turbo |
-| **HeyGen** | 480p or 768p; start frame only | 141 at 768p |
+| **HeyGen** | 480p, 768p or 2K; start frame only | 141 at 768p |
 
 All builds take text, a start image with an optional last frame (HeyGen takes the start frame only), or up to 9 reference images. Length runs from 4 or 5 seconds up to 15, with a default of 6. Ratios are 16:9, 4:3, 1:1, 3:4 and 9:16. A prompt is required even when you supply images, and there is no negative prompt.
 
@@ -125,13 +127,13 @@ Grok's video engine has two versions, **v1.0** and **v1.5**. Clips run 6 to 15 s
 
 ## Seedance {#seedance}
 
-Seedance has four versions: **v2 mini** (the default), **v2 fast**, **v2** and **v2.5**.
+Seedance comes in several versions, including **v2 mini** (the default), **v2 fast**, **v2**, **v2.5** and **v2.6**.
 
-- **Resolution:** 480p or 720p, and 1080p on v2 only.
-- **Length:** 4 to 15 seconds, and up to 30 seconds on v2.5.
+- **Resolution:** 480p or 720p on most versions. v2 adds 1080p. v2.6 offers 720p, 1080p and 4K, with no 480p.
+- **Length:** 4 to 15 seconds, and up to 30 seconds on v2.5 and v2.6.
 - **Shape:** 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16.
 - **Inputs:** text, one start image, or up to 9 references. The generator warns that Seedance often rejects image-to-video requests and can flag ordinary images as copyrighted; a rejected request is refunded. There is an audio checkbox, off by default, and no negative prompt.
-- **Cost:** at 720p for 5 seconds, about 490 on v2 mini, 1,000 on v2 and 1,500 on v2.5.
+- **Cost:** at 720p for 5 seconds, about 490 on v2 mini, 1,000 on v2 and 1,500 on v2.5. For v2.6, check the cost button before you generate.
 
 ## HappyHorse {#happyhorse}
 

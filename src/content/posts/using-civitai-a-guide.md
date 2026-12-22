@@ -25,7 +25,7 @@ seo:
 | 8/30/2023 | First version published |
 | 11/26/2024 | Small Updates |
 | 7/30/2025 | Revised content due to recent updates |
-| 12/22/2026 | Reporting content needs a signed-in account |
+| 12/22/2026 | The Report option needs a signed-in account |
 
 ## The Basics
 
@@ -71,7 +71,7 @@ Similarly, content that depicts, or is based on the likeness of real people – 
 
 All uploaded content can be manually flagged for review, including user accounts, models, model sample images, reviews, review images, and comments. We encourage the Community to help the moderation team police the site, **by reporting resources which violate the Terms of Service**.
 
-You need to be signed in to report content. There are many ways to report content, specific to each content type. Details are included in the relevant sections, below.
+You need to be signed in to use the Report option. If you don't have an account, email [compliance@civitai.com](mailto:compliance@civitai.com). There are many ways to report content, specific to each content type. Details are included in the relevant sections, below.
 
 ## Navigating the Site
 

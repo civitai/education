@@ -45,7 +45,7 @@ Prices in this guide are what the generator's price check returned on October 26
 | A video that starts on one image and ends on another | Wan 2.7, Wan 3.0, Kling V3, Vidu Q1 or Q3, MiniMax H3, LTX, Flux 3 Video | These take an optional last frame |
 | A video that keeps a character or object from your pictures | For example Seedance, Kling V3, Vidu, HappyHorse, Wan 2.7, MiniMax H3 or Veo 3 | These take reference images |
 | An existing video changed by a prompt | Wan 2.7, HappyHorse v1.0, Grok v1.0 | The Edit Video workflow |
-| The highest resolution | Vidu Q4 (from an image) or Seedance v2.6 | Both go up to 4K. The other engines go up to 1080p |
+| The highest resolution | Vidu Q4 (from an image) or Seedance v2.6 | Both go up to 4K. See [the resolution column](#engines-at-a-glance) for the others |
 
 ## Pick the workflow first {#pick-the-workflow-first}
 
@@ -73,7 +73,7 @@ Length and resolution are the maximums the generator's form offers. Audio means 
 | --- | --- | --- | --- | --- |
 | Veo 3 | Veo 3.1, Fast Mode and Standard | 8 s | Set by aspect ratio (up to 1920 by 1080) | Checkbox, off by default |
 | Vidu | Q1, Q3, Q4 | 16 s (Q3, Q4) | 1080p (Q3), 4K (Q4) | Q3 checkbox; Q4 always on from an image |
-| MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 1080p (Max) | None |
+| MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 2K (Api Standard, HeyGen), 1080p (Max) | None |
 | Kling | V1.6, V2, V2.5 Turbo, V3 | 15 s (V3) | Not set on the form | V3 checkbox |
 | Grok | v1.0, v1.5 | 15 s | 1080p (v1.5, not in Reference to Video) | None |
 | Seedance | v2 mini, v2 fast, v2, v2.5, v2.6 | 30 s (v2.5, v2.6), 15 s others | 4K (v2.6), 1080p (v2), 720p others | Checkbox |

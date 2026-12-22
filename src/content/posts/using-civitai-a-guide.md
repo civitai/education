@@ -2,7 +2,7 @@
 title: "Using Civitai – A Beginner’s Guide"
 slug: "using-civitai-a-guide"
 date: "2023-08-30T18:58:48Z"
-modified: "2025-07-30T22:17:25Z"
+modified: "2026-12-22T20:30:00Z"
 categories:
   - "beginner-guides"
   - "civitai"
@@ -25,6 +25,7 @@ seo:
 | 8/30/2023 | First version published |
 | 11/26/2024 | Small Updates |
 | 7/30/2025 | Revised content due to recent updates |
+| 12/22/2026 | Reporting content needs a signed-in account |
 
 ## The Basics
 
@@ -70,7 +71,7 @@ Similarly, content that depicts, or is based on the likeness of real people – 
 
 All uploaded content can be manually flagged for review, including user accounts, models, model sample images, reviews, review images, and comments. We encourage the Community to help the moderation team police the site, **by reporting resources which violate the Terms of Service**.
 
-There are many ways to report content, specific to each content type. Details are included in the relevant sections, below.
+You need to be signed in to report content. There are many ways to report content, specific to each content type. Details are included in the relevant sections, below.
 
 ## Navigating the Site
 

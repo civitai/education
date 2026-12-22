@@ -2,7 +2,7 @@
 title: "Civitai’s Guide to Purchasing Buzz with Crypto"
 slug: "civitais-guide-to-purchasing-buzz-with-crypto"
 date: "2025-05-22T17:31:27Z"
-modified: "2026-11-09T19:05:00Z"
+modified: "2026-12-22T14:55:00Z"
 categories:
   - "civitai"
   - "news"
@@ -26,6 +26,7 @@ seo:
 | 5/23/2025 | Accepted coins updated |
 | 3/12/2025 | New Crypto Purchase Options |
 | 4/1/2026 | Coinbase Commerce integration removed; article updated |
+| 12/22/2026 | Example deposit addresses labeled |
 
 **?? Important Update – Coinbase Commerce No Longer Available**
 
@@ -68,7 +69,7 @@ We’ll assume you’ve purchased some crypto, and have it ready to transfer in 
 
 Head to the [Buzz purchase page on Civitai](https://civitai.com/purchase/buzz) to begin, either from the link, or from the “Buy Buzz” option, from the Profile Picture Menu.
 
-![](/wp-content/uploads/2025/05/image-1.webp)
+<figure><img src="/wp-content/uploads/2025/05/image-1.webp" alt="Civitai crypto purchase panel with a QR code and a USDC deposit address on Base" loading="lazy"><figcaption><em>Example only. Don’t send crypto to this address unless you want to give your Buzz to Civitai. Always use the deposit address shown in your own account.</em></figcaption></figure>
 
 You’ll be presented with a QR code, and a number of **Currencies**.
 

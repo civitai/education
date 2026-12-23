@@ -2,7 +2,7 @@
 title: "Which Model Should I Use in the Civitai Generator?"
 slug: "which-model-should-i-use-in-the-civitai-generator"
 date: "2026-10-26T21:00:00Z"
-modified: "2026-12-22T20:50:00Z"
+modified: "2026-12-23T03:15:00Z"
 author: "civitai"
 categories:
   - "civitai"
@@ -22,7 +22,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. |
-| 12/22/2026 | Added Seedance v2.6. |
+| 12/22/2026 | Added Seedance v2.5 flash and v2.6. |
 
 ![A chart of goals (photoreal, anime, text, editing, video, speed, low cost) each pointing to a model family](/images/guides/which-model/which-model-cover.webp)
 
@@ -115,7 +115,7 @@ Use an edit model when you have a picture and want to change one thing. The [Ima
 
 - **LTX Video 2.5** (about 40 to 58). Civitai describes LTX as tuned for speed, with text-to-video and image-to-video. It runs on Civitai's GPUs and is the cheapest video option.
 - **Veo 3.1** (about 670 Fast, 1,117 Standard, for 4 seconds). Google's model. Its headline feature is native audio: dialogue, sound effects and music generated with the picture.
-- **Seedance** (about 490 to 1,500 for v2 mini through v2.5; check the cost button for v2.6). ByteDance's model. The newest version, v2.6, goes up to 4K and 30 seconds. It generates audio with the clip, including dialogue and lip sync.
+- **Seedance** (about 490 to 1,500 for v2 mini through v2.5; check the cost button for v2.5 flash and v2.6). ByteDance's model. The newest version, v2.6, goes up to 4K and 30 seconds. It generates audio with the clip, including dialogue and lip sync.
 - **Happy Horse** (about 910). Also generates matching sound with the clip.
 - **Kling** (V2.5 Turbo about 600; check the cost button for other versions). A high-end text-to-video and image-to-video model from Kuaishou.
 - **Wan** (about 101 for Wan 2.2, 650 for Wan 2.7 and 3.0, 1,000 for Wan 2.5). A family of video models from Alibaba that turn a prompt or still image into short, realistic clips.

@@ -42,7 +42,7 @@ Prices in this guide are what the generator's price check returned on October 26
 | --- | --- | --- |
 | The cheapest way to test an idea | LTX 2.3 or 2.5 Distilled | About 40 Buzz for a 5 second 720p clip |
 | A low-cost clip from a still image | Wan 2.2, or MiniMax H3 (Comfy build, with Turbo on) | About 101 Buzz at default settings, and about 150 for 6 seconds |
-| Sound that comes with the clip | For example MiniMax H3, Veo 3, Kling V3 or V4, Seedance, Wan 2.5 and newer, Grok, HappyHorse, HappyWan, Muse Video, Vidu Q3 or Q4, Flux 3 Video, LTX 2.3 or 2.5 | Each makes audio; see [the audio column](#engines-at-a-glance) |
+| Sound that comes with the clip | For example MiniMax H3, Veo 3, Gemini Omni, Kling V3 or V4, Seedance, Wan 2.5 and newer, Grok, HappyHorse, HappyWan, Muse Video, Vidu Q3 or Q4, Flux 3 Video, LTX 2.3 or 2.5 | Each makes audio; see [the audio column](#engines-at-a-glance) |
 | A clip longer than 10 seconds | HappyWan (45 s), Wan 3.0, Kling V4 and Muse Video (30 s), Seedance v2.5, v2.5 flash and v2.6 (30 s), Flux 3 Video (20 s), LTX 2.3 and 2.5 (20 s), Vidu Q3 and Q4 (16 s), or Kling V3, MiniMax H3, Grok, HappyHorse, Gemini Omni 1.2 Flash and Wan 2.7 (15 s) | See [the length column](#engines-at-a-glance) |
 | A video that starts on one image and ends on another | Wan 2.7, Wan 3.0, HappyWan, Kling V3 or V4, Vidu Q1 or Q3, MiniMax H3, LTX, Gemini Omni, Flux 3 Video (v3.0 and Max) | These take an optional last frame |
 | A video that keeps a character or object from your pictures | For example Seedance, Kling V3 or V4, Vidu, HappyHorse, HappyWan, Muse Video, Wan 2.7, MiniMax H3, Gemini Omni, Flux 3 Video v3.1 or Veo 3 | These take reference images |
@@ -79,7 +79,7 @@ Length and resolution are the maximums the generator's form offers. Audio shows 
 | Gemini Omni | 1.1 Flash, 1.2 Flash | 15 s (1.2 Flash), 10 s (1.1 Flash) | 4K | Always on |
 | Vidu | Q1, Q3, Q4 | 16 s (Q3, Q4) | 1080p (Q3), 4K (Q4) | Q1 none; Q3 checkbox; Q4 always on from an image, checkbox with references |
 | MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 2K (Api Standard, HeyGen), 1080p (Max) | Always on |
-| Kling | V1.6, V2, V2.5 Turbo, V3, V4 | 30 s (V4), 15 s (V3), 10 s others | 1080p (V4), not set on the form for others | V3 checkbox; V4 always on; others none |
+| Kling | V1.6, V2, V2.5 Turbo, V3, V4 | 30 s (V4), 15 s (V3), 10 s others | 1080p (V4), not set on the form for others | V3 checkbox; V4 always on; V1.6, V2 and V2.5 Turbo none |
 | Grok | v1.0, v1.5 | 15 s | 1080p (v1.5, not in Reference to Video) | Always on |
 | Seedance | v2 mini, v2 fast, v2, v2.5, v2.5 flash, v2.6 | 30 s (v2.5, v2.5 flash, v2.6), 15 s others | 4K (v2.6), 1080p (v2), 720p others | Checkbox |
 | HappyHorse | v1.0, v1.1 | 15 s | 1080p | Always on |
@@ -156,7 +156,7 @@ Seedance comes in several versions, including **v2 mini** (the default), **v2 fa
 
 ## HappyHorse {#happyhorse}
 
-HappyHorse has **v1.0** and **v1.1** (the default). Clips run 3 to 15 seconds at 720p or 1080p. Ratios are 16:9, 4:3, 1:1, 3:4 and 9:16, and v1.1 adds 21:9, 5:4 and 4:5. It takes text, one start image, or up to 9 references. Clips come with sound, and there is no audio checkbox. **Edit Video** works on v1.0 only. It needs a source video and 1 to 9 reference images, and has an audio setting of **Auto** or **Origin**. About 910 Buzz for v1.1 at 720p for 5 seconds, and 1,170 at 1080p.
+HappyHorse has **v1.0** and **v1.1** (the default). Clips run 3 to 15 seconds at 720p or 1080p. Ratios are 16:9, 4:3, 1:1, 3:4 and 9:16, and v1.1 adds 21:9, 5:4 and 4:5. It takes text, one start image, or up to 9 references. Clips made any of these ways come with sound, and there is no audio checkbox. **Edit Video** works on v1.0 only. It needs a source video and 1 to 9 reference images, and has an audio setting of **Auto** or **Origin**. About 910 Buzz for v1.1 at 720p for 5 seconds, and 1,170 at 1080p.
 
 ## HappyWan {#happywan}
 
@@ -214,7 +214,7 @@ Clips from 2.5, 2.7 and 3.0 come with sound, and there is no audio checkbox. Cli
 
 Engines with a **Generate audio** checkbox, and those where audio is always on, can make sound from your prompt, such as sound effects, speech or music, depending on the engine. Describe the sound in the same prompt, for example: *"A kettle whistles on a stove, then a hand lifts it off. Sound of steam, then quiet kitchen noise."* For music and sound effects made on their own, see [Audio and Music on Civitai](/audio-and-music-on-civitai/).
 
-Audio changes the price on some engines: Veo 3 adds about half again (670 to 1,000 Buzz on Fast Mode for 4 seconds), and Kling V3 about a third (1,095 to 1,460). On the other engines, watch the cost button when you tick the checkbox.
+Audio changes the price on some engines: Veo 3 adds about half again (670 to 1,000 Buzz on Fast Mode for 4 seconds), and Kling V3 about a third (1,095 to 1,460). On other engines with the checkbox, watch the cost button when you tick it.
 
 ## Spending less Buzz {#spending-less-buzz}
 

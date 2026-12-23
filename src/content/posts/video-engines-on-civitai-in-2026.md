@@ -2,7 +2,7 @@
 title: "Video Engines on Civitai in 2026"
 slug: "video-engines-on-civitai-in-2026"
 date: "2026-10-26T21:00:00Z"
-modified: "2026-12-22T20:50:00Z"
+modified: "2026-12-23T03:15:00Z"
 author: "civitai"
 categories:
   - "civitai"
@@ -17,14 +17,14 @@ excerpt: "The video engines in the Civitai generator today: what each one accept
 image: "/images/guides/video-engines-on-civitai-in-2026/cover.webp"
 seo:
   title: "Video Engines on Civitai in 2026 - Civitai Education"
-  description: "Compare Veo 3, Vidu, MiniMax H3, Kling, Grok, Seedance, HappyHorse, Flux 3 Video, LTX and Wan in the Civitai generator, with durations, resolutions, audio support and Buzz costs."
+  description: "Compare Veo 3, Gemini Omni, Vidu, MiniMax H3, Kling, Grok, Seedance, HappyHorse, Flux 3 Video, LTX and Wan in the Civitai generator, with durations, resolutions, audio support and Buzz costs."
   ogImage: "/images/guides/video-engines-on-civitai-in-2026/cover.webp"
 ---
 
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. Replaces the Mochi, Hunyuan and Wan 2.1, and Stable Video Diffusion guides. |
-| 12/22/2026 | Added Seedance v2.6 and the MiniMax H3 2K options. |
+| 12/22/2026 | Added Gemini Omni, Flux 3 Video v3.1, Seedance v2.5 flash and v2.6, and the MiniMax H3 2K options. |
 
 ## What this guide covers {#what-this-guide-covers}
 
@@ -41,11 +41,11 @@ Prices in this guide are what the generator's price check returned on October 26
 | The cheapest way to test an idea | LTX 2.3 or 2.5 Distilled | About 40 Buzz for a 5 second 720p clip |
 | A low-cost clip from a still image | Wan 2.2, or MiniMax H3 (Comfy build, with Turbo on) | About 101 Buzz at default settings, and about 150 for 6 seconds |
 | Sound that comes with the clip | For example Veo 3, Kling V3, Seedance, Vidu Q3 or Q4, Flux 3 Video, LTX 2.3 or 2.5 | Each makes audio; see [the audio column](#engines-at-a-glance) |
-| A clip longer than 10 seconds | Wan 3.0 (30 s), Seedance v2.5 and v2.6 (30 s), Flux 3 Video (20 s), LTX 2.3 and 2.5 (20 s), Vidu Q3 and Q4 (16 s), or Kling V3, MiniMax H3, Grok, HappyHorse and Wan 2.7 (15 s) | See [the length column](#engines-at-a-glance) |
-| A video that starts on one image and ends on another | Wan 2.7, Wan 3.0, Kling V3, Vidu Q1 or Q3, MiniMax H3, LTX, Flux 3 Video | These take an optional last frame |
-| A video that keeps a character or object from your pictures | For example Seedance, Kling V3, Vidu, HappyHorse, Wan 2.7, MiniMax H3 or Veo 3 | These take reference images |
+| A clip longer than 10 seconds | Wan 3.0 (30 s), Seedance v2.5, v2.5 flash and v2.6 (30 s), Flux 3 Video (20 s), LTX 2.3 and 2.5 (20 s), Vidu Q3 and Q4 (16 s), or Kling V3, MiniMax H3, Grok, HappyHorse, Gemini Omni 1.2 Flash and Wan 2.7 (15 s) | See [the length column](#engines-at-a-glance) |
+| A video that starts on one image and ends on another | Wan 2.7, Wan 3.0, Kling V3, Vidu Q1 or Q3, MiniMax H3, LTX, Gemini Omni, Flux 3 Video (v3.0 and Max) | These take an optional last frame |
+| A video that keeps a character or object from your pictures | For example Seedance, Kling V3, Vidu, HappyHorse, Wan 2.7, MiniMax H3, Gemini Omni, Flux 3 Video v3.1 or Veo 3 | These take reference images |
 | An existing video changed by a prompt | Wan 2.7, HappyHorse v1.0, Grok v1.0 | The Edit Video workflow |
-| The highest resolution | Vidu Q4 (from an image) or Seedance v2.6 | Both go up to 4K. See [the resolution column](#engines-at-a-glance) for the others |
+| The highest resolution | Vidu Q4 (from an image), Seedance v2.6, Gemini Omni or Flux 3 Video v3.1 | All go up to 4K (2160p), and Flux 3 Video v3.1 gets there by upscaling from 720p. See [the resolution column](#engines-at-a-glance) for the others |
 
 ## Pick the workflow first {#pick-the-workflow-first}
 
@@ -53,32 +53,33 @@ In the generator you choose a **workflow**, and the base model selector's defaul
 
 | Workflow | What you provide | Engines |
 | --- | --- | --- |
-| **Create Video** (Text to Video) | A prompt | Veo 3, Vidu Q1 and Q3, MiniMax H3, Kling, Grok, Seedance, HappyHorse, Flux 3 Video, LTX, Wan 2.2 and newer |
+| **Create Video** (Text to Video) | A prompt | Veo 3, Gemini Omni, Vidu Q1 and Q3, MiniMax H3, Kling, Grok, Seedance, HappyHorse, Flux 3 Video, LTX, Wan 2.2 and newer |
 | **Image to Video** | A start image and a prompt describing the motion. Some engines add an optional last frame | Every engine above, and Vidu Q4 |
-| **Reference to Video** | Several images the clip should draw on (LTX takes one) | Vidu (Q1 and Q4), Veo 3, Kling V3, LTX 2.3 and 2.5, Wan 2.7, HappyHorse, MiniMax H3, Grok v1.5, Seedance |
+| **Reference to Video** | Several images the clip should draw on (LTX takes one) | Vidu (Q1 and Q4), Veo 3, Kling V3, LTX 2.3 and 2.5, Wan 2.7, HappyHorse, MiniMax H3, Grok v1.5, Seedance, Gemini Omni, Flux 3 Video v3.1 |
 | **Keyframes to Video** | Images placed at chosen moments in the clip | Flux 3 Video Max only |
 | **Edit Video** | A source video and a prompt | Wan 2.7, HappyHorse v1.0, Grok v1.0 |
 
-Some features exist on one version only, so the generator moves you to that version when you ask for them: Reference to Video on Kling switches you to V3, and Keyframes to Video on Flux 3 Video switches you to Max. Check the engine name and the version before you press Generate.
+Some features exist on certain versions only, so the generator moves you to a version that has them: Reference to Video on Kling V1.6, V2 or V2.5 Turbo switches you to V3, and on Flux 3 Video, Reference to Video switches you to v3.1 and Keyframes to Video switches you to Max. Check the engine name and the version before you press Generate.
 
-**Last frame.** These engines accept an optional end image beside the start image, so the clip travels from one picture to the other: Vidu (not Q4), Kling V3, LTX, Wan 2.7, Wan 3.0, MiniMax H3 (not HeyGen) and Flux 3 Video. The other engines take a start image only.
+**Last frame.** These engines accept an optional end image beside the start image, so the clip travels from one picture to the other: Vidu (not Q4), Kling V3, LTX, Wan 2.7, Wan 3.0, MiniMax H3 (not HeyGen), Gemini Omni and Flux 3 Video (not v3.1). The other engines take a start image only.
 
 Two more video tools work on a clip you already have: **Upscale** (raise a clip's resolution) and **Interpolate** (smooth a clip by adding frames).
 
 ## Engines at a glance {#engines-at-a-glance}
 
-Length and resolution are the maximums the generator's form offers. Audio means the form has a **Generate audio** checkbox to make sound with the clip. Audio, Turbo, Draft Mode, Enhance prompt, Movement Amplitude and Seed are under the **Advanced** section of the form (it may be collapsed if you closed it before). Mode, Resolution, Duration and Reasoning are outside it.
+Length and resolution are the maximums the generator's form offers. Audio shows whether the form has a **Generate audio** checkbox to make sound with the clip, or whether sound is always on. Audio, Turbo, Draft Mode, Enhance prompt, Movement Amplitude and Seed are under the **Advanced** section of the form (it may be collapsed if you closed it before). Mode, Resolution, Duration and Reasoning are outside it.
 
 | Engine | Versions | Longest clip | Highest resolution | Audio |
 | --- | --- | --- | --- | --- |
 | Veo 3 | Veo 3.1, Fast Mode and Standard | 8 s | Set by aspect ratio (up to 1920 by 1080) | Checkbox, off by default |
+| Gemini Omni | 1.1 Flash, 1.2 Flash | 15 s (1.2 Flash), 10 s (1.1 Flash) | 4K | No checkbox |
 | Vidu | Q1, Q3, Q4 | 16 s (Q3, Q4) | 1080p (Q3), 4K (Q4) | Q3 checkbox; Q4 always on from an image |
 | MiniMax H3 | Comfy, Api, Max by Fal, HeyGen | 15 s | 2K (Api Standard, HeyGen), 1080p (Max) | None |
 | Kling | V1.6, V2, V2.5 Turbo, V3 | 15 s (V3) | Not set on the form | V3 checkbox |
 | Grok | v1.0, v1.5 | 15 s | 1080p (v1.5, not in Reference to Video) | None |
-| Seedance | v2 mini, v2 fast, v2, v2.5, v2.6 | 30 s (v2.5, v2.6), 15 s others | 4K (v2.6), 1080p (v2), 720p others | Checkbox |
+| Seedance | v2 mini, v2 fast, v2, v2.5, v2.5 flash, v2.6 | 30 s (v2.5, v2.5 flash, v2.6), 15 s others | 4K (v2.6), 1080p (v2), 720p others | Checkbox |
 | HappyHorse | v1.0, v1.1 | 15 s | 1080p | None |
-| Flux 3 Video | v3.0, v3.0 Max | 20 s | 1080p | Checkbox (off on v3.0, on by default on Max) |
+| Flux 3 Video | v3.0, v3.0 Max, v3.1 | 20 s | 2160p (v3.1), 1080p others | Checkbox (off on v3.0, on by default on Max); v3.1 always on |
 | LTX | 2.0, 2.3, 2.5 (Dev and Distilled) | 20 s at 720p (2.3, 2.5), 7 s (2.0) | 1080p (2.3, 2.5) | 2.3 and 2.5 checkbox, on by default |
 | Wan | 2.2, 2.2 5B, 2.5, 2.7, 3.0 | 30 s (3.0) | 1080p (2.5, 2.7, 3.0) | None |
 
@@ -93,6 +94,16 @@ Google's Veo 3, at API version 3.1. Pick **Fast Mode** or **Standard** in the ve
 - **Audio:** the **Generate audio** checkbox is off by default.
 - **Cost:** about 670 Buzz for 4 seconds on Fast Mode, 1,340 for 8 seconds, and 1,000 and 2,000 with audio. Standard is about 1,117 for 4 seconds and 2,234 for 8, and 1,666 and 3,333 with audio.
 - **Note:** the live video guide says Veo 3 is a PG-only model. A prompt with profanity or sexually explicit language returns a generic PG clip, with no refund.
+
+## Gemini Omni {#gemini-omni}
+
+Gemini Omni is Google DeepMind's video model. Pick **1.2 Flash** (the default) or **1.1 Flash** in the version dropdown under Model. It takes text, a start image with an optional last frame, or 3 to 6 reference images.
+
+- **Resolution:** 360p, 720p (the default), 1080p or 4K.
+- **Length:** 3 to 15 seconds on 1.2 Flash, or up to 10 seconds when you add a last frame. 1.1 Flash has no length setting and makes clips of up to 10 seconds.
+- **Shape:** 16:9 or 9:16. From a start image, the clip uses whichever of the two is closer to your image.
+- **Audio:** the form has no audio checkbox and no negative prompt.
+- **Cost:** check the cost button before you generate.
 
 ## Vidu {#vidu}
 
@@ -119,7 +130,7 @@ All builds take text, a start image with an optional last frame (HeyGen takes th
 
 Kling has two lines. The older one is **V1.6, V2 and V2.5 Turbo** (V2.5 Turbo is the default): text or one start image, 5 or 10 seconds, 16:9, 1:1 or 9:16, a prompt enhancer and a CFG scale. V1.6 also has a **Standard** or **Professional** mode. About 600 Buzz for V2.5 Turbo at 5 seconds.
 
-**V3** is the newer line. It takes text, a start image with an optional end image, or up to 7 references, and lasts 5 to 15 seconds. It has a **Standard** or **Professional** mode and an audio checkbox, and it has no negative prompt. About 1,095 Buzz for 5 seconds, 1,460 with audio, and 2,920 for 10 seconds with audio. Reference to Video is only available on V3, so choosing it switches you to V3.
+**V3** is the newer line. It takes text, a start image with an optional end image, or up to 7 references, and lasts 5 to 15 seconds. It has a **Standard** or **Professional** mode and an audio checkbox, and it has no negative prompt. About 1,095 Buzz for 5 seconds, 1,460 with audio, and 2,920 for 10 seconds with audio. Reference to Video isn't available on the older line, so choosing it there switches you to V3.
 
 ## Grok {#grok}
 
@@ -127,13 +138,13 @@ Grok's video engine has two versions, **v1.0** and **v1.5**. Clips run 6 to 15 s
 
 ## Seedance {#seedance}
 
-Seedance comes in several versions, including **v2 mini** (the default), **v2 fast**, **v2**, **v2.5** and **v2.6**.
+Seedance comes in several versions, including **v2 mini** (the default), **v2 fast**, **v2**, **v2.5**, **v2.5 flash** and **v2.6**.
 
 - **Resolution:** 480p or 720p on most versions. v2 adds 1080p. v2.6 offers 720p, 1080p and 4K, with no 480p.
-- **Length:** 4 to 15 seconds, and up to 30 seconds on v2.5 and v2.6.
+- **Length:** 4 to 15 seconds, and up to 30 seconds on v2.5, v2.5 flash and v2.6.
 - **Shape:** 21:9, 16:9, 4:3, 1:1, 3:4 or 9:16.
 - **Inputs:** text, one start image, or up to 9 references. The generator warns that Seedance often rejects image-to-video requests and can flag ordinary images as copyrighted; a rejected request is refunded. There is an audio checkbox, off by default, and no negative prompt.
-- **Cost:** at 720p for 5 seconds, about 490 on v2 mini, 1,000 on v2 and 1,500 on v2.5. For v2.6, check the cost button before you generate.
+- **Cost:** at 720p for 5 seconds, about 490 on v2 mini, 1,000 on v2 and 1,500 on v2.5. For v2.5 flash and v2.6, check the cost button before you generate.
 
 ## HappyHorse {#happyhorse}
 
@@ -141,10 +152,11 @@ HappyHorse has **v1.0** and **v1.1** (the default). Clips run 3 to 15 seconds at
 
 ## Flux 3 Video {#flux-3-video}
 
-Flux 3 Video has **v3.0** and **v3.0 Max**. Both run 720p or 1080p, take text or a start image with an optional end image, and cost about 1,105 Buzz at 720p for 5 seconds.
+Flux 3 Video has **v3.0** (the default), **v3.0 Max** and **v3.1**. v3.0 and Max both run 720p or 1080p, take text or a start image with an optional end image, and cost about 1,105 Buzz at 720p for 5 seconds.
 
 - **v3.0:** 4 to 20 seconds, a **Draft Mode** checkbox, and a **Generate audio** checkbox that is off by default.
 - **v3.0 Max:** 5 to 20 seconds, audio on by default, a **Reasoning** setting of Low or High, and a seed. Max is also the only engine with **Keyframes to Video**: you place up to 10 images at chosen frames of the clip, which plays at 24 frames per second.
+- **v3.1:** 5 to 20 seconds at 720p, 1080p, 1440p or 2160p. Clips are made at 720p and upscaled for the higher settings. It takes text, one start image (no end image), or up to 8 reference images, and it is the only Flux 3 Video version with **Reference to Video**. Every clip comes with audio, so there is no audio checkbox. A **Turbo** checkbox generates the clip faster, at some cost to quality. For the price, check the cost button.
 - **Limit:** Flux 3 Video can't animate images rated above PG-13, because its provider rejects them. The generator says so and suggests MiniMax H3.
 
 ## LTX {#ltx}
@@ -170,7 +182,7 @@ References and Edit Video are limited to 10 seconds on Wan 2.7.
 
 ## Sound in your clips {#sound-in-your-clips}
 
-Engines with a **Generate audio** checkbox can make sound from your prompt, such as sound effects, speech or music, depending on the engine. Describe the sound in the same prompt, for example: *"A kettle whistles on a stove, then a hand lifts it off. Sound of steam, then quiet kitchen noise."* For music and sound effects made on their own, see [Audio and Music on Civitai](/audio-and-music-on-civitai/).
+Engines with a **Generate audio** checkbox, and those where audio is always on, can make sound from your prompt, such as sound effects, speech or music, depending on the engine. Describe the sound in the same prompt, for example: *"A kettle whistles on a stove, then a hand lifts it off. Sound of steam, then quiet kitchen noise."* For music and sound effects made on their own, see [Audio and Music on Civitai](/audio-and-music-on-civitai/).
 
 Audio changes the price on some engines: Veo 3 adds about half again (670 to 1,000 Buzz on Fast Mode for 4 seconds), and Kling V3 about a third (1,095 to 1,460). On the other engines, watch the cost button when you tick the checkbox.
 
@@ -204,7 +216,7 @@ Earlier Education guides covered **Mochi**, **Hunyuan Video**, **Wan 2.1** and *
 - **Vidu Q4 won't take my text.** Q4 works from images only. Use Q1 or Q3 for text prompts.
 - **MiniMax H3 asks for a prompt when I gave it an image.** It needs a prompt even with images. Describe the motion.
 - **Flux 3 Video refuses my image.** It rejects images rated above PG-13. Use MiniMax H3 (Comfy) instead.
-- **Reference to Video changed my Kling version.** On Kling it exists only on V3, so the generator switches you to V3. Other engines limit it by version too: Vidu Q3 and Grok v1.0 don't have it.
+- **Reference to Video changed my Kling version.** Kling V1.6, V2 and V2.5 Turbo don't have it, so the generator switches you to V3. Flux 3 Video does the same with v3.1. Other engines limit it by version too: Vidu Q3 and Grok v1.0 don't have it.
 - **The clip is shorter or smaller than I set.** Each engine has its own limits, and switching engines can change your length or resolution. Check the settings after you change engine.
 - **The cost is higher than the table.** Length, resolution, version, mode, audio and extras such as the prompt enhancer all move it. The cost button is the number that counts.
 - **A generation failed or was rejected by the provider.** The live video guide explains what happens to your Buzz when a provider denies a request, and the content rules of provider-hosted engines. Veo 3 and Grok requests are not refunded in some cases (see their notes above).

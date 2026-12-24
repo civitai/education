@@ -80,7 +80,7 @@ Each Deposit Address is _**permanent and specific to your Civitai account**_ –
 
 ### Select the Correct Currency and Deposit Address
 
-Note how the Deposit Address changes based on the currency selected. Some currencies have a number of available networks;
+The Deposit Address changes based on the currency selected. Some currencies have a number of available networks;
 
 <div class="columns">
 
@@ -202,7 +202,7 @@ _Video to follow shortly!_
 **Q**: **Which coins are supported?**
 **A**: For direct deposit to Civitai in exchange for Buzz, we support the currencies listed below.
 
-For direct-deposit to Civitai in exchange for Buzz, we support: BNB, BTC, DOGE, ETH, LTC, PYUDS, SHIB, SOL, TRX, USDC and USDT.
+For direct-deposit to Civitai in exchange for Buzz, we support: BNB, BTC, DOGE, ETH, LTC, PYUSD, SHIB, SOL, TRX, USDC and USDT.
 
 **Q**: **Can I use crypto to buy a Civitai Membership?**
 **A**: Not at this time. The Coinbase Commerce integration, which previously allowed direct membership purchases with crypto, is no longer available. We are actively working on a new solution and will share updates soon. Note that you can still use Coinbase.com or Coinbase Wallet to send crypto via the direct deposit method for purchasing Yellow Buzz.

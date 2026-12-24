@@ -12,23 +12,24 @@ tags:
   - "music"
   - "ace-step"
   - "guide"
-excerpt: "How to make music and sound effects in the Civitai generator with ACE Audio, MiniMax Music 3, YuE2 and Sonilo: what each engine takes, how long a track can be, what it costs in Buzz, and how to train your own audio LoRA in Training Studio."
+excerpt: "How to make music, voices and sound effects in the Civitai generator with ACE Audio, MiniMax Music 3, Seed Audio and Sonilo: what each engine takes, how long a track can be, what it costs in Buzz, and how to train your own audio LoRA in Training Studio."
 image: "/images/guides/audio-and-music-on-civitai/cover.webp"
 seo:
   title: "Audio and Music on Civitai - Civitai Education"
-  description: "Generate music and sound effects on Civitai with ACE Audio, MiniMax Music 3, YuE2 and Sonilo, and train an ACE-Step audio LoRA in Training Studio. Lengths, controls and Buzz costs."
+  description: "Generate music, voices and sound effects on Civitai with ACE Audio, MiniMax Music 3, Seed Audio and Sonilo, and train an ACE-Step audio LoRA in Training Studio. Lengths, controls and Buzz costs."
 ---
 
 | **Last Updated** | **Changes** |
 | --- | --- |
+| 12/24/2026 | Added Seed Audio, with voices and sound effects, and covers for more engines. Updated the list of engines and the field names. |
 | 12/16/2026 | Added the Music page: sharing a song, genres, lyrics, timed comments and playlists. |
 | 10/26/2026 | First version. |
 
 ## What is on offer {#what-is-on-offer}
 
-The Civitai generator can make **music** and **sound effects** from a text description. It does this with four engines: **ACE Audio**, **MiniMax Music 3**, **YuE2** and **Sonilo**. You describe the sound, and for the song engines you can also write the lyrics.
+The Civitai generator can make **music**, **voices** and **sound effects** from a text description. It does this with four engines: **ACE Audio**, **MiniMax Music 3**, **Seed Audio** and **Sonilo**. You describe the sound, and for the song engines you can also write the lyrics.
 
-There is **no text-to-speech** in the generator. It can't read a script aloud in a chosen voice. If you want spoken sound inside a video, some video engines can generate audio with the clip. See [Video Engines on Civitai in 2026](/video-engines-on-civitai-in-2026/).
+To have words spoken aloud, use [Create Voice](#create-voice) with Seed Audio. If you want spoken sound inside a video, some video engines can generate audio with the clip. See [Video Engines on Civitai in 2026](/video-engines-on-civitai-in-2026/).
 
 Songs you post show up on the [Music page](https://civitai.com/music), where anyone can listen, comment and save them to playlists. See [Share your song on the Music page](#music-page).
 
@@ -37,32 +38,34 @@ You can also train your own audio LoRA on the ACE-Step models in Training Studio
 ## Start a track {#start-a-track}
 
 1. Open the generator from the **Create** button.
-2. In the workflow selector, choose **Create Music**. The app describes it as "Generate music from text description and lyrics". It is listed under **Audio**.
-3. Pick an engine in the base model selector: **ACE Audio**, **MiniMax Music 3**, **YuE2** or **Sonilo**. ACE Audio is the default.
+2. In the workflow selector, choose **Create Music**. The app describes it as "Generate music from text description and lyrics". It is listed under **Audio**, next to **Create Voice** and **Create Sound Effect**, which use [Seed Audio](#seed-audio).
+3. Pick an engine in the base model selector: **ACE Audio**, **MiniMax Music 3**, **Seed Audio** or **Sonilo**. ACE Audio is the default.
 4. Describe the track, set a length, and generate. The cost button next to Generate shows the price before you spend.
 
 The form changes with the engine. The next section compares them.
 
 ## The engines at a glance {#the-engines-at-a-glance}
 
-Prices are what the generator's price check returned on October 26, 2026, in Buzz, for the generation itself in Custom mode, with no cover image, at the length shown. Simple mode and a generated cover add steps, so your price can be higher, and **the cost button, which shows the total, is the source of truth**. For how Buzz colors work, see [Buzz Colors: Blue, Yellow and Green](/buzz-colors-blue-yellow-and-green/).
+Prices are what the generator's price check returned on October 26, 2026 (Seed Audio: December 24, 2026), in Buzz, for the generation itself in Custom mode, with no cover image, at the length shown. Simple mode and a generated cover add steps, so your price can be higher, and **the cost button, which shows the total, is the source of truth**. For how Buzz colors work, see [Buzz Colors: Blue, Yellow and Green](/buzz-colors-blue-yellow-and-green/).
 
 | Engine | Makes | Length you can set | Lyrics | About Buzz |
 | --- | --- | --- | --- | --- |
 | ACE Audio | Songs | 1 to 190 seconds (60 by default) | Optional, in Custom mode | 16 for 60 seconds (XL Turbo) |
 | MiniMax Music 3 | Songs | 30 to 300 seconds, in steps of 10 (60 by default) | Required in Custom mode | 45 for 60 seconds |
-| YuE2 | Songs | 1 to 360 seconds (120 by default) | Required in Custom mode | 35 for 120 seconds |
+| Seed Audio | Songs, instrumentals, voices and sound effects | Music 10 to 360 seconds; voice 1 to 120 seconds; sound effect 1 to 30 seconds | Optional, in Custom mode | Up to 195 for 60 seconds of music; up to 49 for a 15 second voice clip; up to 17 for a 5 second sound effect |
 | Sonilo | Music, or a sound effect | Music 5 to 360 seconds; sound effect 0.5 to 180 seconds | None; a prompt only | 176 for 60 seconds of music; 19 for an 8 second sound effect |
 
-Everything except Sonilo has two modes, **Simple** and **Custom**. Simple takes one prompt and a chat model drafts the lyrics and the music description for you. Custom lets you write both. Simple mode runs that drafting step first, which may change the price, so check the cost button.
+For songs, every engine except Sonilo has two modes, **Simple** and **Custom**. Simple takes one prompt and a chat model drafts the lyrics for you. Custom lets you write the music description and the lyrics yourself. Simple mode runs that drafting step first, which may change the price, so check the cost button.
 
 ### Which one to try first {#which-one-to-try-first}
 
 This is a pick by cost and length, not by sound quality, which you should judge by ear:
 
 - **ACE Audio** for low-cost tries (on the XL Turbo version, it was the cheapest we checked). Songs run up to 190 seconds.
-- **MiniMax Music 3** or **YuE2** when you want a longer song, up to 300 and 360 seconds. (Sonilo music also runs to 360 seconds.)
-- **Sonilo** for music from a prompt alone, with no lyrics to write, and for sound effects. It is the priciest at 60 seconds of music, so try ideas on ACE first.
+- **MiniMax Music 3** or **Seed Audio** when you want a longer song, up to 300 and 360 seconds. (Sonilo music also runs to 360 seconds.) Seed Audio and Sonilo cost the most of the four at 60 seconds, so try ideas on ACE first.
+- **Seed Audio** for a spoken voice. It is the only engine with Create Voice.
+- **Seed Audio** or **Sonilo** for sound effects. Seed Audio goes up to 30 seconds and Sonilo up to 180.
+- **Sonilo** for music from a prompt alone, with no lyrics to write. Seed Audio can do this too, with **Instrumental** ticked.
 
 ## ACE Audio {#ace-audio}
 
@@ -70,42 +73,61 @@ ACE Audio is the default music engine. On the default XL Turbo version it was th
 
 - **Simple mode:** type one prompt, "Describe the song you want to generate". A chat model writes the lyrics, a music description, a tempo and a key, and ACE makes the song.
 - **Custom mode:** you fill in these fields:
-  - **Music Description:** "Describe the music style, genre, mood, and instruments", up to 1,000 characters. Required.
+  - **Prompt:** "Describe the music style, genre, mood, and instruments", up to 1,000 characters. Required.
   - **Lyrics:** optional. Use section markers like `[Verse]`, `[Chorus]` and `[Bridge]`.
   - **BPM:** 40 to 200, 120 by default.
+  - **Key:** **Auto** (the default) picks one that fits, or choose a key yourself.
   - **Instrumental Weight** and **Vocal Weight:** each from 0 to 1, 0.5 by default.
 - **Duration (seconds):** 1 to 190.
-- **Cover image** (ACE Audio is the only engine with cover art): tick **Generate cover image** ("Auto-generate an album cover using AI") and the generator also makes cover art from your description. Or upload a square (1:1) **Cover image** of your own (the upload box hides while the checkbox is ticked). The cover is an extra step, so it adds to the price.
-- **Advanced:** CFG Scale, Steps and Seed. (All engines except Sonilo have a Seed in Advanced.) In Custom mode the generator holds CFG and steps at the right values for the version you picked (CFG 1 and 8 steps on Turbo versions, CFG 4 and 50 steps on Base and SFT versions), so changing them does nothing there.
+- **Cover image** (every engine offers this for music): tick **Generate cover image** ("Auto-generate an album cover using AI") and the generator also makes cover art from your description. Or upload a square (1:1) **Cover image** of your own (the upload box hides while the checkbox is ticked). The cover is an extra step, so it adds to the price.
+- **Advanced:** Seed, plus CFG Scale and Steps in Custom mode. (MiniMax Music 3 has a Seed in Advanced too.) In Custom mode the generator holds CFG and steps at the right values for the version you picked (CFG 1 and 8 steps on Turbo versions, CFG 4 and 50 steps on Base and SFT versions), so changing them does nothing there.
 
 ## MiniMax Music 3 {#minimax-music-3}
 
 MiniMax Music 3 makes longer songs, from 30 seconds up to 5 minutes. It has one version, v3.0.
 
-- **Simple mode:** one prompt, and a chat model drafts the caption and lyrics.
-- **Custom mode:** a **Music Description** (up to 2,000 characters) and **Lyrics**. Unlike ACE, MiniMax Music 3 needs both in Custom mode.
-- **Duration:** a slider from 30 to 300 seconds in steps of 10. As with YuE2, this is a maximum length.
+- **Simple mode:** one prompt, and a chat model drafts the music description and lyrics.
+- **Custom mode:** a **Prompt** that describes the music (up to 2,000 characters) and **Lyrics**. Unlike ACE, MiniMax Music 3 needs both in Custom mode.
+- **Maximum duration (seconds):** a slider from 30 to 300 in steps of 10. The model picks the length, up to this limit.
 
-## YuE2 {#yue2}
+## Seed Audio {#seed-audio}
 
-YuE2 makes songs up to 6 minutes long. It has one version, v2, and a default of 120 seconds. The length setting is labeled **Maximum duration (seconds)**, a cap rather than an exact length.
+Seed Audio makes songs, voices and sound effects. It has one version, 1.5. Each kind of audio is its own workflow in the workflow selector, under **Audio**.
 
-- **Simple mode:** one prompt. A chat model drafts the lyrics and style, and the song always uses Melody + chords planning.
-- **Custom mode:** **Music Description**, **Lyrics**, a **Steps** slider (1 to 100, 32 by default) and **Score planning**. Score planning guides the song with a musical score. **Melody + chords** plans the tune and the chord progression, **Melody only** plans just the tune, and **Off** skips the score. You can paste an **ABC score** of your own to skip the automatic composing. The app notes that automatic planning adds time and cost.
+In all three, **Duration** is a target: the model aims for that length. You pay for what it makes, never more than the length you set.
+
+### Songs and instrumentals: Create Music {#seed-audio-music}
+
+- **Simple mode:** describe the song in one prompt, and the lyrics are written for you.
+- **Custom mode:** a **Prompt** of up to 500 characters for the genre, mood, instruments and voice, and optional **Lyrics** of up to 2,350 characters.
+- **Instrumental:** tick this for music with no vocals. The mode and lyrics fields go away, and you describe the music in one prompt.
+- **Duration (seconds):** 10 to 360 in steps of 10, 60 by default.
+
+### Spoken words: Create Voice {#create-voice}
+
+- **Voice:** who is speaking and how, in up to 500 characters. Cover the voice, accent, emotion, pace and any background sound, for example "A warm elderly British man, speaking slowly and gently".
+- **Words to speak:** the words the voice says, as you write them, up to 2,350 characters.
+- **Duration (seconds):** 1 to 120, 15 by default. Give a longer text more time.
+
+Both text fields are required.
+
+### Sound effects: Create Sound Effect {#seed-audio-sound-effect}
+
+Describe the sound in one prompt and set a length from 1 to 30 seconds, 5 by default. The model is asked to leave out speech and music.
 
 ## Sonilo {#sonilo}
 
-Sonilo is the only engine that makes **sound effects**, and the only one without lyrics. Its version is V1.1. Choose what to make with the **Generate** switch:
+Sonilo makes music and **sound effects** from a prompt alone, with no lyrics. Its version is V1.1. Choose what to make with the **Generate** switch:
 
 - **Music:** 5 to 360 seconds, in steps of 5, 60 by default.
 - **Sound effect:** 0.5 to 180 seconds, in steps of 0.5, 8 by default.
 
-Write a prompt of up to 2,000 characters. There is no Simple or Custom mode, no lyrics field and no tempo control; the prompt and the length are all you set.
+Write a prompt of up to 2,000 characters. There is no Simple or Custom mode, no lyrics field and no tempo control. You set the prompt and the length, and for music you can add a [cover image](#ace-audio).
 
 ## Writing a good prompt {#writing-a-good-prompt}
 
 - **Name the genre and the feel first.** "Warm neo-soul with Rhodes chords and brushed drums" tells the engine more than "a nice song".
-- **List instruments and mood.** The Music Description field exists for this.
+- **List instruments and mood.** In Custom mode, the Prompt field is for this and the lyrics have their own field.
 - **Mark the structure in lyrics.** Put `[Verse]`, `[Chorus]` and `[Bridge]` on their own lines.
 - **For a sound effect, describe the source and the space.** "A wooden door creaks open in a stone hallway" gives more to work from than "door sound".
 - **Match the length to the lyrics.** A 30 second track may not fit three verses and two choruses. If the lyrics are long, give the engine more seconds.
@@ -116,7 +138,7 @@ Goal: a 60 second acoustic song about leaving a small town.
 
 1. Open the generator from **Create** and choose **Create Music**. Keep **ACE Audio** and the default **XL Turbo** version.
 2. Switch the **Mode** to **Custom**.
-3. In **Music Description**, type: *Warm acoustic folk, fingerpicked guitar, soft brushed drums, gentle male vocal, nostalgic and hopeful.*
+3. In **Prompt**, type: *Warm acoustic folk, fingerpicked guitar, soft brushed drums, gentle male vocal, nostalgic and hopeful.*
 4. In **Lyrics**, write a short structure, for example:
 
    ```text
@@ -132,7 +154,7 @@ Goal: a 60 second acoustic song about leaving a small town.
 6. Check the cost button. The table above suggests about 16 Buzz for 60 seconds. Turning on **Generate cover image** adds a step, and the button will show it.
 7. Generate. If the balance of voice and instruments is off, adjust **Instrumental Weight** or **Vocal Weight** and run again.
 
-To compare engines, run the same description and lyrics on MiniMax Music 3 (the lyrics are required there) and YuE2 and listen to the three side by side.
+To compare engines, run the same description and lyrics on MiniMax Music 3 (the lyrics are required there) and Seed Audio and listen to the three side by side.
 
 ### A second example: a sound effect {#sound-effect-example}
 
@@ -196,13 +218,13 @@ Audio runs default to 5 epochs. When the run finishes, you can listen to the sam
 
 ## Troubleshooting {#troubleshooting}
 
-- **Generate shows a message that a field is required.** In Custom mode, ACE needs a Music Description. MiniMax Music 3 and YuE2 need a Music Description and Lyrics. Simple mode needs only the prompt.
+- **Generate shows a message that a field is required.** Every engine needs a prompt. In Custom mode, MiniMax Music 3 also needs Lyrics. Create Voice needs both the Voice description and the Words to speak.
 - **My CFG and Steps changes did nothing.** On ACE in Custom mode the generator keeps them at the values for the version you picked. Switch versions to change the behavior.
-- **The track is shorter than I set.** The YuE2 and MiniMax Music 3 lengths are maximums, not exact lengths. Each engine also has its own range, so a number that works on ACE is clamped to MiniMax Music 3's range of 30 to 300 seconds.
-- **The cost is higher than the table.** Simple mode runs an extra drafting step, a generated cover is an extra step, and YuE2's automatic score planning adds cost.
+- **The track isn't the length I set.** The MiniMax Music 3 length is a maximum, and the Seed Audio length is a target, so neither is exact. Each engine also has its own range, so a number that works on ACE is clamped to MiniMax Music 3's range of 30 to 300 seconds.
+- **The cost is higher than the table.** Simple mode runs an extra drafting step, and a generated cover is an extra step.
 - **A training clip won't continue.** Every clip needs a label. Write one, or use Auto-label when it's available, then continue.
 - **My training run failed.** A failed run is refunded automatically. See the Studio guide's troubleshooting.
-- **I wanted a spoken voice.** Text-to-speech isn't offered. Some video engines can generate sound with a clip; see the [video engines guide](/video-engines-on-civitai-in-2026/).
+- **I wanted a spoken voice.** Use [Create Voice](#create-voice). Some video engines can also generate sound with a clip; see the [video engines guide](/video-engines-on-civitai-in-2026/).
 
 ## I need more help! {#i-need-more-help}
 

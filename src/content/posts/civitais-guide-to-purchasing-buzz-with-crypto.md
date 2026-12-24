@@ -2,7 +2,7 @@
 title: "Civitai’s Guide to Purchasing Buzz with Crypto"
 slug: "civitais-guide-to-purchasing-buzz-with-crypto"
 date: "2025-05-22T17:31:27Z"
-modified: "2026-12-22T14:55:00Z"
+modified: "2026-12-24T06:35:00Z"
 categories:
   - "civitai"
   - "news"
@@ -27,6 +27,7 @@ seo:
 | 3/12/2025 | New Crypto Purchase Options |
 | 4/1/2026 | Coinbase Commerce integration removed; article updated |
 | 12/22/2026 | Example deposit addresses labeled |
+| 12/24/2026 | Deposit addresses and QR codes removed from the example screenshots |
 
 **?? Important Update – Coinbase Commerce No Longer Available**
 
@@ -69,7 +70,7 @@ We’ll assume you’ve purchased some crypto, and have it ready to transfer in 
 
 Head to the [Buzz purchase page on Civitai](https://civitai.com/purchase/buzz) to begin, either from the link, or from the “Buy Buzz” option, from the Profile Picture Menu.
 
-<figure><img src="/wp-content/uploads/2025/05/image-1.webp" alt="Civitai crypto purchase panel with a QR code and a USDC deposit address on Base" loading="lazy"><figcaption><em>Example only. Don’t send crypto to this address unless you want to give your Buzz to Civitai. Always use the deposit address shown in your own account.</em></figcaption></figure>
+<figure><img src="/wp-content/uploads/2025/05/image-1.webp" alt="Civitai crypto purchase panel for USDC on Base, with the QR code and deposit address hidden" loading="lazy"><figcaption><em>Example only. The QR code and address are hidden here. Always use the ones shown in your own account.</em></figcaption></figure>
 
 You’ll be presented with a QR code, and a number of **Currencies**.
 
@@ -79,19 +80,19 @@ Each Deposit Address is _**permanent and specific to your Civitai account**_ –
 
 ### Select the Correct Currency and Deposit Address
 
-Note how the Deposit Address changes based on the currency selected. Some currencies have a number of available networks;
+The Deposit Address changes based on the currency selected. Some currencies have a number of available networks;
 
 <div class="columns">
 
 <div class="column">
 
-![](/wp-content/uploads/2025/05/Screenshot-2026-03-12-161339.webp)
+![Civitai crypto deposit panel with DOGE selected, with the QR code and deposit address hidden](/wp-content/uploads/2025/05/Screenshot-2026-03-12-161339.webp)
 
 </div>
 
 <div class="column">
 
-![](/wp-content/uploads/2025/05/Screenshot-2026-03-12-161354.webp)
+![Civitai crypto deposit panel with USDC selected and its list of networks open, with the QR code and deposit address hidden](/wp-content/uploads/2025/05/Screenshot-2026-03-12-161354.webp)
 
 </div>
 
@@ -113,7 +114,7 @@ We’re going to send $10 USD worth of Bitcoin, from Coinbase.com, to our Civita
 
 We paste in our Civitai Bitcoin Deposit address, or, if on mobile, scan the QR code to copy the address to clipboard;
 
-<figure><img src="/wp-content/uploads/2025/05/image-2.webp" alt="Civitai crypto deposit panel with a QR code and a Bitcoin deposit address" loading="lazy"><figcaption><em>Example only. Don’t send crypto to this address unless you want to give your Buzz to Civitai. Always use the deposit address shown in your own account.</em></figcaption></figure>
+<figure><img src="/wp-content/uploads/2025/05/image-2.webp" alt="Civitai crypto deposit panel for Bitcoin, with the QR code and deposit address hidden" loading="lazy"><figcaption><em>Example only. The QR code and address are hidden here. Always use the ones shown in your own account.</em></figcaption></figure>
 
 And make our payment!
 
@@ -125,7 +126,7 @@ Additionally – and _this is extremely important_ – if sending Bitcoin (BTC) 
 
 <div class="column">
 
-Note the **Send to** address, corresponding to the Civitai Deposit Address.Note that these addresses are **PERSONAL TO YOUR CIVITAI ACCOUNT. DO NOT** use the address in this example, unless you want to buy Buzz for the Civitai team!
+Note the **Send to** address, corresponding to the Civitai Deposit Address. Deposit addresses are **PERSONAL TO YOUR CIVITAI ACCOUNT**. Only use the one shown in your own account, never one from a guide or screenshot. We’ve hidden ours in this example.
 
 Also note the Send time. Some transactions – USDC on the Base network for example – can complete in minutes. Others are much, much, slower.
 
@@ -135,7 +136,7 @@ This particular transaction took ~20 minutes to complete.
 
 <div class="column">
 
-![](/wp-content/uploads/2025/05/Screenshot-2026-03-12-141641.webp)
+![Coinbase screen for sending $10 in Bitcoin, with the Send to address hidden](/wp-content/uploads/2025/05/Screenshot-2026-03-12-141641.webp)
 
 </div>
 
@@ -201,7 +202,7 @@ _Video to follow shortly!_
 **Q**: **Which coins are supported?**
 **A**: For direct deposit to Civitai in exchange for Buzz, we support the currencies listed below.
 
-For direct-deposit to Civitai in exchange for Buzz, we support: BNB, BTC, DOGE, ETH, LTC, PYUDS, SHIB, SOL, TRX, USDC and USDT.
+For direct-deposit to Civitai in exchange for Buzz, we support: BNB, BTC, DOGE, ETH, LTC, PYUSD, SHIB, SOL, TRX, USDC and USDT.
 
 **Q**: **Can I use crypto to buy a Civitai Membership?**
 **A**: Not at this time. The Coinbase Commerce integration, which previously allowed direct membership purchases with crypto, is no longer available. We are actively working on a new solution and will share updates soon. Note that you can still use Coinbase.com or Coinbase Wallet to send crypto via the direct deposit method for purchasing Yellow Buzz.

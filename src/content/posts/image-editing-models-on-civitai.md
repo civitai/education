@@ -2,6 +2,7 @@
 title: "Image Editing Models on Civitai"
 slug: "image-editing-models-on-civitai"
 date: "2026-10-26T19:00:00Z"
+modified: "2026-12-28T18:00:00Z"
 author: "civitai"
 categories:
   - "civitai"
@@ -19,20 +20,22 @@ covers:
   - "nano-banana"
   - "seedream"
   - "qwen-image-edit"
+  - "qwen-image-2-1"
   - "muse-image"
   - "flux-3"
 reviewed: "2026-10-26"
-excerpt: "The main image editing models in the Civitai generator, including GPT Image 2.5 and Krea 3: what each is best at, what it costs in Buzz, how many reference images it takes, and the same three edits run on every model."
+excerpt: "The main image editing models in the Civitai generator, including GPT Image 2.5 and Krea 3: what each is best at, what it costs in Buzz, how many reference images it takes, and the same three edits run on most of them."
 image: "/images/guides/image-editing-models-on-civitai/cover.webp"
 seo:
   title: "Image Editing Models on Civitai - Civitai Education"
-  description: "Compare GPT Image 2.5, Krea 3, Krea 2, Nano Banana, Seedream, Qwen Image Edit, Muse Image and Flux.3 for editing images in the Civitai generator, with Buzz costs and side-by-side results."
+  description: "Compare GPT Image 2.5, Krea 3, Krea 2, Nano Banana, Seedream, Qwen Image Edit, Qwen Image 2.1, Muse Image and Flux.3 for editing images in the Civitai generator, with Buzz costs and side-by-side results."
   ogImage: "/images/guides/image-editing-models-on-civitai/cover.webp"
 ---
 
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 10/26/2026 | First version. Replaces the GPT Image 1 guide. |
+| 12/28/2026 | Added Qwen Image 2.1 and 2.1 Turbo. |
 
 ![A white mug on a wooden table, then the same photo edited with Krea 3 and with GPT Image 2.5 Flare so the mug is matte black with lavender beside it](/images/guides/image-editing-models/image-editing-cover.webp)
 
@@ -48,7 +51,7 @@ Three things differ from model to model, and they decide which one you reach for
 - **How many reference images it accepts.**
 - **What it costs in Buzz.**
 
-This guide covers the main edit models, then shows the same three edits run on all of them. The generator's model picker lists others too, and the list changes as models are added.
+This guide covers the main edit models, then shows the same three edits run on all of them except Qwen Image 2.1, which we added later. The generator's model picker lists others too, and the list changes as models are added.
 
 :::note
 The generator has no mask or inpainting brush, and none of these edit models take a mask. To change one region, describe it in the prompt ("the sign on the left"). The generator does have a **Sketch Edit** tool, on the reference image tile, for drawing on your image to point at what you mean. Its own notice says results vary by model and that Nano Banana works best with sketch annotations.
@@ -66,6 +69,7 @@ Costs are about what one 1:1 image cost at the time of writing, with one referen
 | Nano Banana | up to 7 | 44 (V2.1 at 1K) | Keeping a person or pet looking like themselves |
 | Seedream | up to 7 | 135 (v5.0 Pro), 52 (v5.0 Lite) | High-resolution output and typography |
 | Qwen Image Edit | up to 3 | 50 (25 steps) | Open-weight edits and text changes |
+| Qwen Image 2.1 | up to 10 | 49 at 1K, 20 for Turbo | Edits with many references, at a low price on Turbo |
 | Muse Image | up to 4 | 13 | The lowest fixed price per edit |
 | Flux.3 | up to 10 | 63 at 1K | Edits that use many references |
 
@@ -123,6 +127,22 @@ Qwen Image Edit is the editing build of Alibaba's open-weight Qwen-Image. Civita
 - **Cost:** the 2511 version is about 50 Buzz at 25 steps with one image, 56 with two, and about 100 at 50 steps.
 - **In our test:** it followed the single-image edits. In the two-image test the mug took the place of the jar.
 
+## Qwen Image 2.1 and 2.1 Turbo {#qwen-image-2-1}
+
+[Qwen Image 2.1](https://civitai.com/models/2954443) is a newer Qwen model from Alibaba Cloud that creates and edits images with one model. It comes in two versions: the standard **2.1** and **2.1 Turbo**, which runs in eight fixed steps and costs less. In the generator these are separate from Qwen Image Edit. To open one directly, press **Create** on that version of its model page.
+
+- **Inputs:** 1 to 10 reference images. The output size follows your references, so you choose 1K or 2K but not an aspect ratio.
+- **Best at:** its model page lists edits that keep people and products recognizable, and improved typography.
+- **Cost:** quoted on December 28, 2026, at default settings:
+
+| Version | 1K, one reference | 1K, two references | 2K, one reference |
+| --- | --- | --- | --- |
+| 2.1 (25 steps) | about 49 | about 64 | about 228 |
+| 2.1 Turbo | about 20 | about 25 | about 88 |
+
+- **Settings:** the standard version has a steps slider, and more steps cost more. Turbo has none. LoRAs made for Qwen 2.1 can be used with it, but LoRAs for the older Qwen models can't.
+- **In our test:** not included. We added it after running the side-by-side edits below, so try your own edit on both versions before settling on one.
+
 ## Muse Image
 
 Muse Image is Meta's image model, hosted on Civitai. It has a single version with no LoRAs, steps or seed. When editing, it takes the output size from your references.
@@ -136,14 +156,14 @@ Muse Image is Meta's image model, hosted on Civitai. It has a single version wit
 
 Flux.3 is Black Forest Labs' image model. It has no LoRA, steps or seed controls, and offers 1K, 2K and 4K output.
 
-- **Inputs:** 1 to 10 reference images, the most of any model here.
+- **Inputs:** 1 to 10 reference images, tied with Qwen Image 2.1 for the most here.
 - **Best at:** edits that need many references.
 - **Cost:** about 63 Buzz at 1K and 130 at 2K.
 - **In our test:** it followed the edits, but placed the lavender partly behind the mug, and wrote OPEN LATE smaller and on one line where the other models used two.
 
 ## Side-by-side results
 
-We ran three edits on every model from the same source images, with the same prompt each time. Each result below is from one run, and the Buzz under each name is what that image cost. Settings: GPT Image at high quality, Krea 2 on Turbo at 8 steps, Qwen Image Edit 2511 at 25 steps, Nano Banana V2.1, Flux.3 and Krea 3 at 1K, Seedream v5.0 Pro at its 2K default. These are one test's results, not a ranking: run the edit again and you will get a different image.
+We ran three edits on every model except Qwen Image 2.1 from the same source images, with the same prompt each time. Each result below is from one run, and the Buzz under each name is what that image cost. Settings: GPT Image at high quality, Krea 2 on Turbo at 8 steps, Qwen Image Edit 2511 at 25 steps, Nano Banana V2.1, Flux.3 and Krea 3 at 1K, Seedream v5.0 Pro at its 2K default. These are one test's results, not a ranking: run the edit again and you will get a different image.
 
 The source images (a white mug on a table, a café entrance with a blank chalkboard, and a reading room) were made with Flux.1 Schnell for about 2 Buzz each. The edit examples cost about 1,524 Buzz in all, at the prices in the table above.
 

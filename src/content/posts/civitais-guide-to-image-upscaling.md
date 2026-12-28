@@ -2,7 +2,7 @@
 title: "Civitai’s Guide to Image Upscaling!"
 slug: "civitais-guide-to-image-upscaling"
 date: "2024-01-19T23:32:29Z"
-modified: "2024-08-23T04:16:35Z"
+modified: "2026-12-28T18:00:00Z"
 categories:
   - "civitai"
 tags:
@@ -24,6 +24,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 1/19/2023 | First version published |
+| 12/28/2026 | Rewrote the Upscaling on Civitai section: the upscalers in the generator, sizes, limits and costs. |
 
 ## What is Upscaling?
 
@@ -45,11 +46,50 @@ There are many upscale models designed for image enhancement, and the most popul
 
 Upscaling for Stable Diffusion image generation has become ubiquitous. Images are often generated at a lower resolution, then through upscaling (sometimes using img2img, or other models) are scaled to the final image size.
 
-The Civitai on-site Image Generator now has the ability to upscale images after generation! [Check out the Guide to get started!](/using-civitai-the-on-site-image-generator/)
+The Civitai generator can upscale an image you made there or one you upload. New to the generator? Start with [Using Civitai: The On-Site Image Generator](/using-civitai-the-on-site-image-generator/).
+
+### How to upscale an image
+
+1. Open the generator and choose the **Upscale** workflow. For an image you already generated, you can pick **Upscale** from its menu instead.
+2. Add your images, up to 10 at a time.
+3. Pick an upscaler in the upscaler card.
+4. Choose a multiplier (x1.5, x2, x2.5 or x3) or a target resolution (2K or 4K).
+5. Check the cost on the Generate button, then generate.
+
+2K makes the long side 2048 pixels, and 4K makes it 3840. The long side of the result can be at most 4096 pixels. A size that would go past that is grayed out. In a batch, an image that is too large for the multiplier you chose is upscaled by a smaller one if that fits, and an image that can't be upscaled at all is marked **Excluded** with the reason.
 
 <figure><img src="/wp-content/uploads/2024/01/Screenshot-2024-08-23-000521.webp" alt="" width="849" height="417" loading="lazy"><figcaption><em>Upscale option from the kebab (three dots) menu</em>, <em>or the magic wand menu</em></figcaption></figure>
 
 <div data-embed="image-compare" data-mode="horizontal"><img src="/wp-content/uploads/2024/01/1.webp" alt="before" width="832" height="1216" data-role="before" loading="lazy"><img src="/wp-content/uploads/2024/01/2.jpg" alt="after" width="3840" height="5568" data-role="after" loading="lazy"><figcaption>A before and after Upscale from the Civitai Image Generator</figcaption></div>
+
+### Which upscaler to pick
+
+The upscaler card has three quick options. Costs are what we were quoted on December 28, 2026 for one 1024×1024 image. They can change, so **the cost on the Generate button is the source of truth**.
+
+| Upscaler | About Buzz per image | Good to know |
+| --- | --- | --- |
+| RelayVSR | 2 to 4 | The default. For source images up to 2048×2048 pixels in total. A larger image is upscaled with Remacri instead. |
+| Remacri | 3 to 5 | A popular general-purpose upscaler, and the one to use for larger source images. |
+| Bria Upscale Exact | 61 | Made to enlarge an image without changing it. Has limits on the source image, listed below. |
+
+To use a different upscaler, press **Swap** on the card.
+
+RelayVSR and Remacri cost a little more the more you enlarge the image. Bria Upscale Exact cost the same 61 Buzz at every size we checked from that image.
+
+### Bria Upscale Exact
+
+[Bria Upscale Exact](https://civitai.com/models/3084770) comes from Bria AI. Its model page describes it as built for faithful enlargement: faces, text, colors and composition stay the same, while edges, textures and fine detail are rebuilt at the new size. There is no prompt. Consider it for a product shot, a portrait or an image with lettering, where the larger version has to look like the same picture.
+
+It costs much more than the other two, so try RelayVSR or Remacri first if the image doesn't need that.
+
+Your source image has to fit these limits:
+
+- **Smallest size:** at least 256 pixels on each side.
+- **Largest size:** up to 2048×2048 pixels in total, about 4.2 megapixels.
+- **Shape:** the long side can be at most 8 times the short side.
+- **Enlargement:** up to 4 times the original size. A small image can't always reach 2K or 4K in one go.
+
+Sizes Bria can't reach are grayed out. An image it can't take is marked **Excluded** with the reason, or you may see a message that it can't be upscaled further. Either way, you find out before you spend any Buzz.
 
 ## Upscaling inside a Local Stable Diffusion Interface
 

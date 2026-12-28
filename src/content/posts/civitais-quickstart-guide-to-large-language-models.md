@@ -104,7 +104,7 @@ The impact was immediate and massive – especially in the stock market. Nvidia,
 
 DeepSeek’s appeal doesn’t stop there. It has official [Android](https://play.google.com/store/apps/details?id=com.deepseek.chat&hl=en_US&pli=1) and [iOS apps](https://apps.apple.com/us/app/deepseek-ai-assistant/id6737597349) and can run locally, delivering GPT-4-like performance from a [surprisingly small, lightweight model](https://huggingface.co/deepseek-ai/DeepSeek-R1-Zero).
 
-A great way to dive into DeepSeek R1 locally is through **[LM Studio](https://lmstudio.ai/)** ([details below](#lm-studio)!). It’s an excellent tool that supports a range of quantized models, making it possible to run DeepSeek R1 even on smaller GPUs with ease.
+A great way to dive into DeepSeek R1 locally is through **[LM Studio](https://lmstudio.ai/)** ([details below](#some-easy-options-to-run-local-llms)!). It’s an excellent tool that supports a range of quantized models, making it possible to run DeepSeek R1 even on smaller GPUs with ease.
 
 ![](/wp-content/uploads/2025/01/Screenshot-2025-01-28-115406.webp)
 

@@ -2,7 +2,7 @@
 title: "Which Model Should I Use in the Civitai Generator?"
 slug: "which-model-should-i-use-in-the-civitai-generator"
 date: "2026-10-26T21:00:00Z"
-modified: "2026-12-23T03:15:00Z"
+modified: "2026-12-28T18:00:00Z"
 author: "civitai"
 categories:
   - "civitai"
@@ -23,6 +23,7 @@ seo:
 | --- | --- |
 | 10/26/2026 | First version. |
 | 12/22/2026 | Added Seedance v2.5 flash and v2.6. |
+| 12/28/2026 | Added Qwen Image 2.1 and 2.1 Turbo. |
 
 ![A chart of goals (photoreal, anime, text, editing, video, speed, low cost) each pointing to a model family](/images/guides/which-model/which-model-cover.webp)
 
@@ -33,7 +34,7 @@ The generator offers dozens of models, and it adds more often. You do not need t
 You switch models with the base model selector in the generator form. It shows the model you are using now, and selecting it opens the list of models. On a phone the list is a full-screen **Select Base Model** dialog. Use the search box to find a model by name. Open the generator from the **Create** button. For the basics of writing a prompt and generating, see [Using Civitai: The On-Site Image Generator](/using-civitai-the-on-site-image-generator/).
 
 :::note
-Prices in this guide are about what one default image or clip cost on October 26, 2026. They change, and your price can differ. **The cost button next to Generate is the source of truth.** For how Buzz colors work, see [Buzz Colors: Blue, Yellow and Green](/buzz-colors-blue-yellow-and-green/).
+Prices in this guide are about what one default image or clip cost on October 26, 2026, unless a later date is given. They change, and your price can differ. **The cost button next to Generate is the source of truth.** For how Buzz colors work, see [Buzz Colors: Blue, Yellow and Green](/buzz-colors-blue-yellow-and-green/).
 :::
 
 ## Quick picks {#quick-picks}
@@ -51,12 +52,12 @@ Prices in this guide are about what one default image or clip cost on October 26
 
 ## What a model costs {#costs}
 
-Costs are for one image at 1:1 with default settings, or one default clip with audio off, except where a quality or size is named. Each row is the price we saw on October 26, 2026. Veo and Seedance prices here are with audio off. Turning audio on costs more.
+Costs are for one image at 1:1 with default settings, or one default clip with audio off, except where a quality or size is named. Each row is the price we saw on October 26, 2026, except Qwen Image 2.1 and 2.1 Turbo, which we checked on December 28, 2026. Veo and Seedance prices here are with audio off. Turning audio on costs more.
 
 | Band | Image models | About Buzz |
 | --- | --- | --- |
-| Under 20 | SDXL, Illustrious and Pony V7 (3), Flux.2 Klein 4B (4), Z-Image Turbo (4), GPT Image 2.5 at low quality (8), Anima (11), Flux.1 Dev (12), Krea 2 Turbo (12), Muse Image (13), GPT Image 2.5 at medium (18) | 3 to 18 |
-| 20 to 60 | Qwen (23), HiDream (30), Flux.2 Dev (40), Ideogram (42), Nano Banana V2.1 at 1K (44), Krea 3 at 1K (45), Seedream v5.0 Lite (52) | 23 to 52 |
+| Under 20 | SDXL, Illustrious and Pony V7 (3), Flux.2 Klein 4B (4), Z-Image Turbo (4), GPT Image 2.5 at low quality (8), Anima (11), Flux.1 Dev (12), Krea 2 Turbo (12), Muse Image (13), Qwen Image 2.1 Turbo at 1K (15), GPT Image 2.5 at medium (18) | 3 to 18 |
+| 20 to 60 | Qwen (23), HiDream (30), Qwen Image 2.1 at 1K (38), Flux.2 Dev (40), Ideogram (42), Nano Banana V2.1 at 1K (44), Krea 3 at 1K (45), Seedream v5.0 Lite (52) | 23 to 52 |
 | 60 to 150 | Flux.3 at 1K (63), GPT Image 2.5 at high quality (69), Seedream v5.0 Pro at 2K (135) | 63 to 135 |
 
 | Band | Video models | About Buzz |
@@ -96,7 +97,7 @@ These families prompt differently. Illustrious, NoobAI and Pony respond to tag l
 ## Readable text inside the image {#text}
 
 - **Z-Image Turbo** (about 4). Civitai's ecosystem page lists legible in-image text, in Chinese and English, as a strength of the Z-Image family. It is our first pick because it is among the cheapest options and Civitai lists its text as a strength.
-- **Qwen** (about 23). Listed on Civitai for unusually legible in-image text.
+- **Qwen** (about 23). Listed on Civitai for unusually legible in-image text. The newer **Qwen Image 2.1** (about 38, or 15 for Turbo) lists refined typography among its improvements.
 - **GPT Image 2.5** (about 18 at medium, 69 at high). In our editing test every model spelled OPEN LATE correctly, GPT Image included. We did not test text in new images.
 - **Seedream** (about 52 for v5.0 Lite, 135 for Pro). Built for fine-grained typography and high resolution, per Civitai's page.
 
@@ -104,12 +105,12 @@ Put the exact words in quotation marks in your prompt, and keep them short. Shor
 
 ## Editing an image you already have {#editing}
 
-Use an edit model when you have a picture and want to change one thing. The [Image Editing Models on Civitai](/image-editing-models-on-civitai/) guide compares eight of them on the same three edits, with prices. In short:
+Use an edit model when you have a picture and want to change one thing. The [Image Editing Models on Civitai](/image-editing-models-on-civitai/) guide compares eight of them on the same three edits, with prices, and also covers Qwen Image 2.1. In short:
 
 - **Nano Banana**: Civitai describes it as built to keep a person's or pet's likeness across edits.
 - **Krea 3** kept the rest of the scene intact in our tests, as several other models did.
 - **Muse Image** (about 13) is the lowest fixed price. GPT Image 2.5 at low quality is about 8.
-- **Flux.3** takes up to 10 reference images.
+- **Flux.3** and **Qwen Image 2.1** take up to 10 reference images.
 
 ## Video {#video}
 
@@ -129,6 +130,7 @@ We have not timed these, so this is a guide to models that Civitai describes as 
 - **Z-Image Turbo** (about 4). Civitai's Z-Image page says Turbo renders in just a handful of steps.
 - **Flux.2 Klein 4B** (about 4). Civitai's Flux.2 page calls the Klein line its fastest Flux.2 line.
 - **Krea 2 Turbo** (about 12). Civitai describes it as an 8-step distilled build of Krea 2 Raw.
+- **Qwen Image 2.1 Turbo** (about 15). It runs in eight steps, where the standard version uses 25 by default.
 - **LTX Video 2.5** (about 40 for the distilled build). Civitai describes LTX as tuned for speed.
 
 ## The lowest cost {#cost}

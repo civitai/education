@@ -2,7 +2,7 @@
 title: "Using Civitai – The On-Site Image Generator"
 slug: "using-civitai-the-on-site-image-generator"
 date: "2023-09-06T12:08:34Z"
-modified: "2025-03-14T03:44:50Z"
+modified: "2026-12-28T18:00:00Z"
 categories:
   - "beginner-guides"
   - "civitai"
@@ -28,6 +28,7 @@ seo:
 | 7/13/2024 | Huge “Workflow” Update! |
 | 8/16/2024 | Flux Generation Update! |
 | 11/14/2024 | Video Generation Update! |
+| 12/28/2026 | Updated the upscaling options. |
 
 ## Video Generation?
 
@@ -205,9 +206,9 @@ There are five (technically six!) versions of Flux, selectable from the **Model 
 
 After an image has been generated, you’ll have the option to **Upscale** it, from the **magic wand menu**.
 
-Upscaling increases the size of the image by either **1.5**, **2**, **2.5** or **3** times for a modest Buzz cost.
+Upscaling increases the size of the image by **1.5**, **2**, **2.5** or **3** times, or to a **2K** or **4K** target size.
 
-Civitai uses a popular upscale model called **4x Foolhardy Remacri** to ensure crisp, clean, upscaled images.
+The upscaler card has three quick options: **RelayVSR** (the default), **Remacri** and **Bria Upscale Exact**. Press **Swap** to pick a different one. Our [Guide to Image Upscaling](/civitais-guide-to-image-upscaling/#upscaling-on-civitai) covers what each one costs and when to use it.
 
 </div>
 

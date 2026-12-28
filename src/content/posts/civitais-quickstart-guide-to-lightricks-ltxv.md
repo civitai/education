@@ -24,7 +24,7 @@ seo:
 | **Last Updated** | **Changes** |
 | --- | --- |
 | 11/25/2024 | First Version |
-| 12/19/2024 | New img2video workflow & [Prompt-Enhancing GPT!](#prompt-enhancer) |
+| 12/19/2024 | New img2video workflow & [Prompt-Enhancing GPT!](#prompting) |
 | 12/19/2024 | New LTXV Version – 2b 0.9.1! |
 | 2/5/2024 | [Lightricks on the Civitai Generator!](#ltxv-in-civitai-s-generator) |
 | 3/6/2025 | [New LTXV Version – 2b 0.9.5!](/civitais-quickstart-guide-to-lightricks-ltxv/#workflows-model-version-0-9-5-latest-model) |

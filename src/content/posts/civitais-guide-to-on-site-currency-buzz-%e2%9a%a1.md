@@ -58,7 +58,7 @@ There are a number of avenues to obtain Buzz! While direct purchase provides imm
     Yellow Buzz can be purchased with cryptocurrency via direct deposit from any wallet or exchange – please see our [Guide to Purchasing Buzz with Crypto](/civitais-guide-to-purchasing-buzz-with-crypto/) for more details.
 
 
--   **Engage** on [Civitai.com](https:\\www.civitai.com)! Free Blue Buzz is awarded by reacting to images, reviews, and comments, and also when other Civitans add your content to collections, or post images to models you’ve uploaded.
+-   **Engage** on [Civitai.com](https://civitai.com)! Free Blue Buzz is awarded by reacting to images, reviews, and comments, and also when other Civitans add your content to collections, or post images to models you’ve uploaded.
 
 <figure><img src="/wp-content/uploads/2023/10/Screenshot-2025-02-03-232953-1024x636.webp" alt="" width="1024" height="636" loading="lazy"><figcaption><em>Earn Free Blue Buzz by engaging with other Civitans! Note that in this example, the user has a <a href="https://civitai.green/pricing">Civ</a><a href="https://civitai.green/pricing" target="_blank" rel="noreferrer noopener">itai M</a><a href="https://civitai.green/pricing">embership</a>, granting enhanced Buzz rewards via the Rewards Multiplier!</em></figcaption></figure>
 

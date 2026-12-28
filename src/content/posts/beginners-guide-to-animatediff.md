@@ -240,7 +240,7 @@ For a full, comprehensive guide on installing ComfyUI and getting started with A
 
 #### ComfyUI Custom Nodes
 
-Custom Nodes for ComfyUI are available! Clone these repositories into the ComfyUI **custom\_nodes** folder, and download the [Motion Modules](#models), placing them into the respective extension **model directory.** **Note that these custom nodes cannot be installed together** – it’s one or the other.
+Custom Nodes for ComfyUI are available! Clone these repositories into the ComfyUI **custom\_nodes** folder, and download the [Motion Modules](#requirements-caveats), placing them into the respective extension **model directory.** **Note that these custom nodes cannot be installed together** – it’s one or the other.
 
 Two of the most popular repos are;
 
